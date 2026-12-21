@@ -57,12 +57,13 @@ function resize(){
   zoom = Math.min(3.4,w/(get('address').offsetWidth*1.05))
   jiraOverflow = Math.max(0,jira.scrollHeight+barHeight-h)
   closingStart=duration+jiraOverflow+measureAssist()+measureCheckout()
-  closingLength=unit*(reduced.matches?3.6:8)
+  closingLength=unit*(reduced.matches?4:11)
   document.body.style.height = Math.ceil(h+closingStart+closingLength)+'px'
   update()
 }
 const mix = (a,b,t)=>a+(b-a)*t
 function update(){
+  if(scrollY>closingStart*.8)prepareWindows()
   const offset=scrollY
   const p = offset/duration
   const step = (a,b)=>Math.max(0,Math.min(1,(p-a)/(b-a)))
@@ -89,7 +90,7 @@ function update(){
   updateAssist(afterJira(Math.min(scrollY,closingStart)-duration-jiraOverflow))
   camera.style.opacity=1
   get('signature').hidden=scrollY<=closingStart
-  showEvidence((scrollY-closingStart)/closingLength)
+  if(scrollY<=closingStart)resetClosing()
   if(scrollY>closingStart) closeWalkthrough((scrollY-closingStart)/closingLength)
   get('url').textContent = address.slice(0,Math.round(address.length*step(.38,.64)))
   get('enter').style.opacity = ease(.60,.64)-ease(.66,.69)
@@ -101,28 +102,6 @@ function update(){
   get('blank').style.opacity = 1-ease(.76,.83)
   jira.style.opacity = ease(.76,.85)
   jira.style.transform = 'translateY('+Math.max(-jiraOverflow,Math.min(0,duration-offset))+'px)'
-}
-function closeWalkthrough(t){
-  const app=ramp(t,.02,.14),browser=ramp(t,.16,.28)
-  const back=ramp(t,.26,.61),reveal=ramp(t,.64,.84)
-  const motion=!reduced.matches
-  camera.style.opacity=1-app
-  if(motion){
-    camera.style.transformOrigin='50% 50%'
-    camera.style.transform=`perspective(${h*1.6}px) translateY(${app*42}%) rotateX(${app*28}deg) scale(${1-app*.91})`
-    browserFrame.style.transform=`translate(${browser*w*.5}px,${browser*h*.5}px) scale(${1-browser})`
-  }
-  browserFrame.style.opacity=1-browser
-  // Start close enough that the unlit glass fills the viewport, even in portrait.
-  const factor=motion?mix(Math.max(w/.54,h/.294)/deskWidth,1,back):1
-  const width=deskWidth*factor
-  const center=mix(w/2,w*(w <= h ? .42 : .5)-deskWidth*.0155,motion?back:1)
-  desk.style.transform=`translate(${center-width*.4845}px,${h/2-width*.2813}px) scale(${factor})`
-  desk.style.opacity=motion?1:browser
-  const signature=get('signature')
-  signature.style.opacity=reveal
-  signature.style.clipPath=motion?`inset(0 0 ${(1-reveal)*8}% 0)`:'none'
-  signature.style.transform=motion?`translateY(${(1-reveal)*8}%)`:'none'
 }
 get('start').onclick = ()=>scrollTo({top:duration*.26,behavior:reduced.matches?'instant':'smooth'})
 window.addEventListener('scroll',update,{passive:true})
