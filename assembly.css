@@ -1,14 +1,19 @@
 #drawing{background-image:linear-gradient(90deg,#246ca212 1px,transparent 1px),linear-gradient(#246ca212 1px,transparent 1px);background-size:3.2vmin 3.2vmin}
 #drawing{position:absolute;inset:0;width:100%;color:#176391;opacity:0;pointer-events:none}
-#desk.drafted img{opacity:var(--ink)}
+#desk.drafted>img{opacity:var(--ink)}
 #desk.drafted #drawing{opacity:var(--lines);stroke-dasharray:2400;stroke-dashoffset:var(--trace)}
 #desk.drafted #signature{background:radial-gradient(ellipse at 30% 115%,#14677966,transparent 58%),radial-gradient(ellipse at 90% -20%,#6150aa66,transparent 65%),#0a111d}
-#evidence{position:absolute;inset:0;perspective:105vh;pointer-events:none}
-#evidence>div{position:absolute;left:50%;top:50%;width:min(35vw,55vh);aspect-ratio:1.75;padding:2.4em;font:500 min(1vw,1.56vh)/1.5 Inter,sans-serif;color:white;background:linear-gradient(125deg,#203f55ef,#141730eb);box-shadow:0 2em 6em #00152f50,inset 0 0 2em #9ee8ff20;border:1px solid #b1dbff85;border-radius:1.5em}
-#evidence small{font:1em monospace;color:#85e7e1;letter-spacing:.08em}
-#evidence p{color:white;font-size:1.85em;letter-spacing:-.05em;margin:.55em 0}
-#evidence i{display:block;width:85%;height:.5em;margin:.9em 0;background:linear-gradient(90deg,#76ebcc,#8fafff 75%,#ffffff20 75%);border-radius:1em}
-#evidence i:nth-last-child(2){width:66%}
-#evidence i:last-child{width:93%}
-@media(max-aspect-ratio:1/1){#evidence>div{width:62vw;font-size:1.75vw}}
-@media(prefers-reduced-motion:reduce){#assembly,#evidence{display:none}}
+#minimize{position:absolute;inset:0;width:100%;height:100%;z-index:11;pointer-events:none}
+#dock.closing{z-index:12}
+#desktopLight{
+  position:absolute;left:21.3%;top:12.65%;width:54.3%;height:52.8%;
+  background:radial-gradient(ellipse 85% 130% at 15% 0%,transparent 55%,#7ed1db66 56%,#18568f77 62%,transparent 75%),
+    radial-gradient(ellipse 87% 122% at 100% 115%,#151935 26%,#493e83 55%,#649ed1 59%,transparent 60%),
+    linear-gradient(145deg,#172153,#4c97b6 42%,#0d314f 70%);
+}
+#evidence{pointer-events:none;z-index:13}
+#evidence .coLabel svg{stroke:currentColor;fill:none;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+#evidence .coLayer{height:175em;padding-top:30em}
+#evidence .coMain span,#evidence .coWords h1 span{color:#ffcb8b}
+.ciTicks{height:6em;margin-top:12em;background:repeating-linear-gradient(90deg,transparent 0 5.95%,#1d252c 5.95% 6.66667%),linear-gradient(90deg,#98e4d7 80%,#ffc587 80%)}
+@media(prefers-reduced-motion:reduce){#assembly,#minimize{display:none}}

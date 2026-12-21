@@ -1,35 +1,50 @@
-﻿#assembly{position:absolute;inset:0;z-index:15;overflow:hidden;font:500 var(--co)/1.3 Inter,sans-serif;color:#f6fbff;background:radial-gradient(ellipse at 74% 46%,#244778 0,#111d37 32%,#080f20 65%,#060b15)}
-.coGrid{position:absolute;inset:-40%;background:linear-gradient(90deg,#84d9ff16 1px, transparent 1px),linear-gradient(#84d9ff16 1px,transparent 1px);background-size:50em 50em;background-position:var(--coDrift) 0;transform:perspective(900em) rotateX(62deg) rotateZ(-20deg);mask-image:linear-gradient(90deg,transparent 20%,black 68%,transparent)}
+#assembly,#evidence{position:absolute;inset:0;z-index:15;overflow:hidden;font:450 var(--co)/1.3 Inter,sans-serif;color:#f4f8fa;background:radial-gradient(ellipse at 79% 26%,#36556266,transparent 36%),radial-gradient(ellipse at 63% 88%,#1a595855,transparent 39%),#0a1119}
+.coGrid{position:absolute;inset:0;background:radial-gradient(circle,#a7dce62e .8px,transparent 1px) 0 0/24em 24em;mask-image:linear-gradient(95deg,transparent 14%,black 76%)}
 .coCopy{position:absolute;top:50%;left:7%;width:574em;transform:translateY(-50%)}
-.coEyebrow,.coLabel,#assemble{font:600 15em/1.3 Consolas,monospace;letter-spacing:.105em;color:#89f1db}
+.coEyebrow,.coLabel,#assemble{font:500 15em/1.35 "Geist Mono",Consolas,monospace;letter-spacing:.055em;color:#a6e2d9}
 .coWords{position:relative;height:310em;margin-top:24em}
 .coWords>div{position:absolute;inset:0}
-.coWords h1{font:600 80em/1.01 Inter,sans-serif;letter-spacing:-.069em;margin:0}
-.coWords h1 span{background:linear-gradient(110deg,#83f7d8,#88baff 60%,#c6a9ff);color:transparent;background-clip:text}
-.coWords>div:nth-child(4) span{background-image:linear-gradient(100deg,#ffdd8d,#ff9668)}
+.coWords h1{font:550 76em/1.06 Inter,sans-serif;letter-spacing:-.055em;margin:0}
+.coWords h1 span{color:#a6e2d9}
+.coWords>div:nth-child(4) span{color:#ffcb8b}
 .coWords p{font-size:23em;line-height:1.52;letter-spacing:-.018em;color:#bfcee4;margin:1.1em 0 0;max-width:21em}
 #assemble{position:absolute;bottom:7%;left:7%;color:#bee6ff;pointer-events:none}
 .coStage{position:absolute;left:71%;top:50%;perspective:1500em}
 .coStack{transform-style:preserve-3d}
-.coStack>div{position:absolute;box-sizing:border-box;top:0;left:0;translate:-50% -50%;width:508em;padding:27em 32em;border:1px solid #afdfff66;border-radius:26em;background:linear-gradient(120deg,#223d61f7,#0b152cf7);box-shadow:0 6em 0 #314863,0 30em 60em #0005,inset 0 1px #ffffff42;backface-visibility:hidden}
-.coStack .coFace{width:412em;background:linear-gradient(150deg,#f9fdff,#d6e5fa);color:#15243f;box-shadow:0 8em 0 #8ba1be,0 38em 80em #0009;padding:34em}
+.coStack>div{position:absolute;top:0;left:0;translate:-50% -50%;width:508em;padding:23em 28em;border-radius:16em;backface-visibility:hidden}
+.coStack .coFace{width:410em;padding:31em}
 .coLabel,.coAmount,.coBank>div:first-child{display:flex;justify-content:space-between;align-items:center}
-.coLabel{color:var(--accent,#79efd7)}
-.coLabel span{letter-spacing:0;color:#bacce5;font-weight:400}
-.coFace .coLabel,.coFace .coLabel span{color:#485878}
+.coLabel{gap:.65em;color:var(--accent,#ade2db);letter-spacing:.065em;text-transform:uppercase}
+.coLabel span{margin-left:auto;letter-spacing:0;color:#c1d0d9;text-transform:none}
+
 .coPay{font-size:38em;font-weight:650;letter-spacing:-.055em;margin:.48em 0}
-.coBank{padding:24em;border-radius:19em;color:white;background:radial-gradient(ellipse at 0% 100%,#6e60d4,transparent 63%),repeating-radial-gradient(ellipse at 124% 120%,transparent 0 7em,#d8d6ff3d 8em 9em),linear-gradient(130deg,#171c47,#3060bb 70%,#45c8df);box-shadow:0 14em 26em #384d883d}
-.coBank svg{display:block;width:45em;height:33em;margin:24em 0}
-.coBank>div{font:600 18em/1.2 Consolas,monospace;letter-spacing:.035em}
-.coAmount,.coSubmit{font-size:20em;font-weight:600;letter-spacing:-.02em}
+.coStack>div,.coSources>div{
+  border:1px solid rgb(219 245 255 / 27%);
+  background:linear-gradient(119deg,#e1faff14,transparent 41%,#c4f6ff0b 76%,transparent) var(--tint,#101e2b85);
+  backdrop-filter:blur(16px) saturate(125%);
+  box-shadow:inset 0 0 22px #bde9ff06,0 12px 32px #02070f30;
+}
+.coLabel svg{width:1.38em;height:1.38em}
+.coLayer .coLabel{justify-content:flex-start}
+.coLayer code{font: .97em "Geist Mono",monospace;color:#b1d5e8}
+.coAlert .coLabel span{color:var(--accent)}
+.coGuides{position:absolute;width:640em;height:770em;translate:-50% -50%;stroke:#b8e4ed66}
+.coGrid:after{content:"";position:absolute;inset:0 -16%;background:radial-gradient(ellipse 14% 68% at calc(45% + var(--coDrift)) 42%,#c9efef22,transparent);transform:skewX(-18deg)}
+.coBank:before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-radial-gradient(ellipse at 105% 128%,transparent 0 7em,#defcff42 7.5em 8em);mask-image:linear-gradient(105deg,transparent 12%,black)}
+.coBank>svg{display:block;width:45em;height:33em;margin:24em 0}
+.coBank>div svg{width:1.5em}
+.coBank{position:relative;isolation:isolate;overflow:hidden;padding:24em;border-radius:14em;color:white;background:linear-gradient(122deg,#32535d,#21313d 58%,#537478);border:1px solid #defaff52;box-shadow:0 12em 32em #03091233}
+
+.coBank>div{font:500 18em/1.2 "Geist Mono",monospace;letter-spacing:.035em}
+.coAmount,.coSubmit{font-size:20em;font-weight:550;letter-spacing:-.02em}
 .coAmount{margin:1.55em 0 1em}
-.coSubmit{text-align:center;background:#101e3b;color:white;padding:.83em;border-radius:.72em}
-.coStack .coLayer{height:166em;border-left:4em solid var(--accent)}
-.coMain{font-size:32em;letter-spacing:-.04em;font-weight:600;margin:.38em 0 .22em}
-.coDetail,.coSteps,.coChecks{color:#bfd2ec;font-size:19em}
-.coStack .coAlert{--accent:#ffcb87!important;background:linear-gradient(125deg,#57362b,#261b27);box-shadow:0 5em #a2664e,0 0 68em #ff904240;border-color:#ffc47d}
-.coAlert .coMain,.coAlert .coDetail{color:#ffdcac}
-.coStack .coTest{background:linear-gradient(145deg,#173b46,#0c172d);border-color:#7beed9}
+.coSubmit{text-align:center;background:#bde8df;color:#102729;padding:.77em;border-radius:.42em}
+.coStack .coLayer{height:154em}
+.coMain{font-size:29em;letter-spacing:-.03em;font-weight:550;margin:.45em 0 .22em}
+.coDetail,.coSteps,.coChecks{color:#cedae0;font-size:19em}
+.coStack .coAlert{--accent:#ffd399;--tint:#402f22b8;border-color:#ffc88480}
+
+.coStack .coTest{--tint:#103337ad}
 .coSteps{line-height:2;margin:1em 0}
 .coChecks{color:#8df2d8;line-height:1.9;border-top:1px solid #afffee40;padding-top:.7em}
 @media(max-aspect-ratio:94/100){
@@ -37,6 +52,7 @@
  .coWords{height:207em;margin-top:16em}
  .coWords h1{font-size:49em}
  .coWords p{font-size:17em;margin-top:.7em}
+ .coGuides{width:405em;height:540em}
  .coStage{left:50%;top:62%}
  #assemble{bottom:3%}
  .coEyebrow,#assemble{font-size:13em}
@@ -45,11 +61,11 @@
 .coPrologue{padding-bottom:125em}
 .coPrologue svg{position:absolute;left:-7%;width:120%;height:265em;top:80%;opacity:.58;filter:drop-shadow(0 0 12em #71dfff88)}
 .coPrologue h2,.coBridge h2{color:#f6fbff;font:600 68em/1.1 Inter,sans-serif;letter-spacing:-.06em;margin:.32em auto}
-.coPrologue h2 span,.coBridge h2 span{background:linear-gradient(115deg,#83f7d8,#88baff 55%,#c6a9ff);color:transparent;background-clip:text}
+.coPrologue h2 span,.coBridge h2 span{color:#a6e2d9}
 .coPrologue p,.coBridge p{color:#c2d1e8;font-size:24em;line-height:1.55;max-width:34em;margin:0 auto;text-wrap:balance}
 .coSources{display:flex;justify-content:center;gap:26em;margin:46em auto 32em}
-.coSources>div{background:linear-gradient(120deg,#223d61f7,#0b152cf7);border:1px solid #afdfff66;border-radius:1em;padding:1.4em;width:22em;text-align:left;font-size:21em;line-height:1.45;color:#c2d1e8;box-shadow:0 6px #314863,0 24px 48px #0004}
-.coSources>div+div{--accent:#c0aaff}
+.coSources>div{border-radius:.7em;padding:1.4em;width:22em;text-align:left;font-size:21em;line-height:1.45;color:#d0dde3}
+
 .coSources .coLabel{font-size:.77em}
 .coSources h3{color:#fff;font-size:1.34em;letter-spacing:-.04em;margin:.6em 0 .25em}
 .coLaunch{display:flex;align-items:center;justify-content:center;gap:.7em;font-size:22em;font-weight:600;letter-spacing:-.02em}

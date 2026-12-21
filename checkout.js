@@ -50,15 +50,19 @@ function createCheckout(){
       </div>
     </div>
     <div class="coStage">
+      <svg class="coGuides" viewBox="0 0 640 770" fill="none" aria-hidden="true">
+        <path stroke-dasharray="3 6" d="M66 0v770M574 0v770M0 385h640"/>
+        <path d="M0 22h28M14 8v28M612 22h28M626 8v28M0 748h28M14 734v28M612 748h28M626 734v28"/>
+      </svg>
       <div class="coStack">
-        <div class="coLayer" style="--accent:#92caff"><div class="coLabel">01　 REQUIREMENT <span>CHK-243</span></div><div class="coMain">One charge per order</div><div class="coDetail">A retry must keep the original order ID.</div></div>
-        <div class="coLayer" style="--accent:#c0aaff"><div class="coLabel">02　 CODE CHANGE <span>!482</span></div><div class="coMain">Retry on timeout</div><div class="coDetail"><code>retryPayment(order.id)</code></div></div>
-        <div class="coLayer coScenarios" style="--accent:#71ebde"><div class="coLabel">03　 TEST SCENARIOS <span>Guest checkout</span></div><div class="coMain">Success　 ·　 Decline</div><div class="coDetail">What if approval arrives after the retry?</div></div>
-        <div class="coLayer" style="--accent:#82edbe"><div class="coLabel">04　 CI RESULTS <span>Before review</span></div><div class="coMain">2 of 2 checks passed</div><div class="coDetail">Only the existing payment cases ran.</div></div>
+        <div class="coLayer"><div class="coLabel">Requirement <span>CHK-243</span></div><div class="coMain">One charge per order</div><div class="coDetail">A retry must keep the original order ID.</div></div>
+        <div class="coLayer"><div class="coLabel">Code change <span>MR !482</span></div><div class="coMain">Retry on timeout</div><div class="coDetail"><code>retryPayment(order.id)</code></div></div>
+        <div class="coLayer"><div class="coLabel">Test scenarios <span>Guest checkout</span></div><div class="coMain"></div><div class="coDetail">What if approval arrives after the retry?</div></div>
+        <div class="coLayer"><div class="coLabel">CI results <span>Before review</span></div><div class="coMain">2 of 2 checks passed</div><div class="coDetail">Only the existing payment cases ran.</div></div>
         <div class="coFace">
           <div class="coLabel">GUEST CHECKOUT <span>02 / 02</span></div>
           <div class="coPay">Payment</div>
-          <div class="coBank"><div>DEBIT <span>◯◯</span></div><svg viewBox="0 0 52 38" width="48" fill="none" stroke="#382f4455" stroke-width="1.5"><rect x="1" y="1" width="50" height="36" rx="8" fill="#ffedc4"/><path d="M1 12h16v14H1m50-14H35v14h16M9 1l8 11m18 0L43 1M9 37l8-11m18 0 8 11"/></svg><div>••••　 ••••　 ••••　 4242</div></div>
+          <div class="coBank"><div>DEBIT <svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 8q3 4 0 8M9 6q4 6 0 12M14 4q5 8 0 16M19 2q6 10 0 20"/></svg></div><svg viewBox="0 0 52 38" width="48" fill="none" stroke="#382f4477" stroke-width="1.5"><rect x="1" y="1" width="50" height="36" rx="8" fill="#dae4e9"/><path d="M1 12h16v14H1m50-14H35v14h16M9 1l8 11m18 0L43 1M9 37l8-11m18 0 8 11"/></svg><div>••••　 ••••　 ••••　 4242</div></div>
           <div class="coAmount">Order total <span>€129.00</span></div>
           <div class="coSubmit">Pay €129.00 →</div>
         </div>
@@ -83,6 +87,16 @@ function createCheckout(){
     wave.insertAdjacentHTML('beforeend',`<path d="M-100 ${80+y} C340 ${480-y},430 ${y-180},820 ${140+y*.4} S1220 ${400-y*2},1620 ${40+y}"/>`)
   }
   const gap=layers[2]
+  const symbols=[
+    'M5 3h10l4 4v14H5z M14 3v5h5M9 12h6M9 16h4',
+    'M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18',
+    'M3 5h4v4H3zM3 15h4v4H3zM11 7h10M11 17h10',
+    'M21 12a9 9 0 1 1-18 0 9 9 0 1 1 18 0M8 12l3 3 5-6'
+  ]
+  layers.forEach((layer,i)=>{
+    layer.querySelector('.coLabel').insertAdjacentHTML('afterbegin',`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="${symbols[i]}"/></svg>`)
+  })
+  const guides=find('.coGuides')
   return progress=>{
     // Reserve half the scroll range for the original exploded checkout.
     const t=Math.max(0,Math.min(1,(progress-.245)*2))
@@ -93,7 +107,8 @@ function createCheckout(){
     const unit=Math.min(w/(phone?425:1420),h/(phone?905:820))
     assembly.style.setProperty('--co',unit+'px')
     assembly.style.opacity=ramp(progress,0,.035)*(1-finish)
-    assembly.style.setProperty('--coDrift',progress*330+'px')
+    assembly.style.setProperty('--coDrift',progress*70+'%')
+    guides.style.opacity=open*(1-solve)
     const depart=ramp(progress,.108,.14)
     intro.hidden=depart===1
     bridge.hidden=handoff===0
@@ -124,7 +139,7 @@ function createCheckout(){
       word.style.opacity=1-enter-leave
       word.style.transform='translateY('+((enter-leave)*24)+'%)'
     })
-    stack.style.transform=`rotateX(${-8+open*12-solve*9}deg) rotateY(${-19+open*6+solve*23+out*32}deg) rotateZ(${5-open*9+solve*1.5}deg) scale(${(phone ? .69 : 1)*(1-.28*out)})`
+    stack.style.transform=`rotateX(${-6+open*9-solve*6}deg) rotateY(${-16+open*8+solve*15+out*32}deg) rotateZ(${4-open*6+solve}deg) scale(${(phone ? .69 : 1)*(1-.28*out)})`
     face.style.opacity=1-ramp(t,.085,.24)
     face.style.transform=`translate3d(${-open*58}%,${-open*40}%,${(65+open*380)*unit}px) rotateY(${-open*52}deg)`
     layers.forEach((el,i)=>{
@@ -132,12 +147,13 @@ function createCheckout(){
       const active=i===2
       const lift=active?focus*(1-solve):0
       const spread=open*(1-solve)
-      el.style.opacity=(1-solve)*(active?1:1-.63*focus)
-      el.style.transform=`translate3d(${phone ? n*1.1-lift*2 : n*(2+spread*6)-lift*9}%,${n*(8+spread*103)-lift*4}%,${(-i*27+spread*n*(phone?26:62)+lift*(phone?60:130)-solve*360)*unit}px) rotateX(${open*10}deg) rotateY(${lift*12}deg)`
+      el.style.opacity=ramp(t,.095,.23)*(1-solve)*(active?1:1-.52*focus)
+      el.style.transform=`translate3d(${phone ? n-lift*2 : n*spread*4-lift*7}%,${n*(8+spread*108)-lift*4}%,${(-i*27+spread*n*(phone?26:52)+lift*(phone?60:115)-solve*360)*unit}px) rotateX(${open*7}deg) rotateY(${lift*9}deg)`
     })
     const flagged=focus>.35
     gap.classList.toggle('coAlert',flagged)
-    gap.querySelector('.coMain').textContent=flagged?'Missing · Late approval':'Success　 ·　 Decline'
+    gap.querySelector('.coMain').textContent=flagged?'Late approval untested':'Success and decline'
+    gap.querySelector('.coLabel span').textContent=flagged?'Coverage gap':'Guest checkout'
     test.style.opacity=solve
     test.style.transform=`translate3d(0,${(1-solve)*38}%,${(solve*500-430)*unit}px) rotateX(${(1-solve)*60}deg)`
     find('.coChecks').style.opacity=ramp(t,.745,.81)

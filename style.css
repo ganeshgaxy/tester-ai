@@ -75,11 +75,18 @@ article{padding-top:20px}
 #signature span{letter-spacing:.1em;color:#a6f2e5}
 #signature div{font-size:1.62cqw;letter-spacing:-.02em}
 #signature em{font-weight:650}
+#signature a{display:inline-flex;align-items:center;gap:.45em;min-height:32px;padding:.38em .9em;font-size:max(12px,1.15cqw);font-weight:550;color:#ecfbff;background:#ffffff0d;border:1px solid #ffffff50;border-radius:.6em;text-decoration:none}
+#signature a svg{width:1.26em;height:1.26em;color:#a6f2e5}
+#signature a:hover,#signature a:focus-visible{background:#89ecdf24;border-color:#a6f2e5}
+#signature a:focus-visible{outline:2px solid #a6f2e5;outline-offset:3px}
 @media(max-width:680px){
   #start,#signature{font-size:2.15cqw;gap:1.25cqw}
   #start .displayTitle,#signature .displayTitle{font-size:4.35cqw}
   #signature div{font-size:2.6cqw}
   #signature em{display:block}
+  #signature:not([hidden]){gap:.65cqw}
+  #signature a{min-height:28px;padding:.24em .65em;position:relative}
+  #signature a:after{content:"";position:absolute;inset:-8px 0}
 }
 
 

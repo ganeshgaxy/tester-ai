@@ -46,6 +46,7 @@
       <path d="M798 108Q798 67 831 67H930Q961 67 961 108M809 108Q809 77 832 77H929Q950 77 950 108M798 444V478H810V444M950 444V478H962V444"/>
       <path d="M202 38l10 10M757 38l10 10M784 38l10 10M967 38l10 10M48 62l10 10M48 372l10 10M53 67V377"/>
     </svg>
+    <div id="desktopLight" hidden></div>
     <button id="start" aria-label="Scroll to begin or activate to wake the display">
       <span class="displayTitle">Welcome the future of <em>AI assisted QA</em></span>
       <span>Scroll to begin &nbsp; ↓</span>
@@ -54,12 +55,46 @@
       <span>Senior Automation QA</span>
       <h2 class="displayTitle">Ganeshan Manickam</h2>
       <div>Foundational Architect behind <em>AI assisted QA</em></div>
+      <a href="https://www.linkedin.com/in/ganeshanm93/" target="_blank" rel="noopener noreferrer" aria-label="Ganeshan Manickam on LinkedIn (opens in a new tab)">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 2h18a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V3a1 1 0 0 1 1-1Zm2 8v9h3v-9Zm1.5-5a1.7 1.7 0 1 0 0 3.4 1.7 1.7 0 1 0 0-3.4ZM10 10v9h3v-4.8c0-2.6 3.1-2.8 3.1 0V19H19v-5.7c0-4.1-4.3-4.4-6.1-2.1V10Z" fill-rule="evenodd"/></svg>
+        LinkedIn ↗
+      </a>
     </footer>
   </div>
-  <div id="evidence" hidden aria-hidden="true">
-    <div><small>01　/　COVERAGE</small><p>Guest checkout</p><i></i><i></i><i></i></div>
-    <div><small>02　/　AUTOMATION</small><p>Payment retry</p><code>await checkout.retryPayment()<br>expect(order.id).toBe(id)</code></div>
-    <div><small>03　/　CI REPORT</small><p>12 passed　 ·　 3 failed</p><i></i><i></i><i></i></div>
+  <canvas id="minimize" hidden aria-hidden="true"></canvas>
+  <div id="evidence" hidden>
+    <div class="coGrid"></div>
+    <div class="coCopy">
+      <div class="coEyebrow">CHK-243　 /　 PAYMENT RETRY</div>
+      <div class="coWords">
+        <h1>One retry.<br><span>Three failures.</span></h1>
+        <p>Every browser returned a new order ID after a retry. The next step is to check whether the shopper was charged twice.</p>
+      </div>
+    </div>
+    <div class="coStage">
+      <svg class="coGuides" viewBox="0 0 640 770" fill="none" aria-hidden="true">
+        <path stroke-dasharray="3 6" d="M66 0v770M574 0v770M0 385h640"/>
+        <path d="M0 22h28M14 8v28M612 22h28M626 8v28M0 748h28M14 734v28M612 748h28M626 734v28"/>
+      </svg>
+      <div class="coStack">
+        <div class="coLayer">
+          <div class="coLabel"><svg viewBox="0 0 24 24"><path d="M3 5h4v4H3zM3 15h4v4H3zM11 7h10M11 17h10"/></svg>Coverage<span>CHK-243</span></div>
+          <div class="coMain">Late approval covered</div>
+          <div class="coDetail">Retry before the first payment responds.</div>
+        </div>
+        <div class="coLayer">
+          <div class="coLabel"><svg viewBox="0 0 24 24"><path d="M7 6l-6 6 6 6M17 6l6 6-6 6M14 3l-4 18"/></svg>Automation<span>order-reference.spec.ts</span></div>
+          <div class="coMain">Keep the original order ID</div>
+          <div class="coDetail"><code>expect(order.id).toBe(originalId)</code></div>
+        </div>
+        <div class="coLayer coAlert">
+          <div class="coLabel"><svg viewBox="0 0 24 24"><path d="M12 3 2 21h20ZM12 10v4m0 3v.2"/></svg>CI report<span>Run #482</span></div>
+          <div class="coMain">12 passed　<span>3 failed</span></div>
+          <div class="coDetail">Chromium · Firefox · WebKit</div>
+          <div class="ciTicks"></div>
+        </div>
+      </div>
+    </div>
   </div>
   <section id="browser" aria-label="Jira walkthrough">
     <div id="chrome">
