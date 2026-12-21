@@ -1,0 +1,11 @@
+# Local 4K walkthrough exports. Keep the smaller site assets in assets/.
+/Ganeshan-Manickam-AI-Assisted-QA-*-4K.mp4
+/Ganeshan-Manickam-AI-Assisted-QA-4K.mp4
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.ssh/
+*.pem
+*.key

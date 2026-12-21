@@ -1,0 +1,91 @@
+﻿/* Replace the fixed-width desktop export with layout based on the panel width. */
+#workspace .runsScreen{align-items:stretch}
+#workspace .runsScreen>div{width:100%;max-width:100%}
+#workspace .runsScreen .wf329{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+#workspace .runsScreen .wf330{
+  flex:none;display:inline-flex;flex-wrap:nowrap;align-items:stretch;
+  height:42px;width:max-content;max-width:100%;overflow:hidden;
+  border:1px solid #c0efff88;border-radius:12px;
+  background:linear-gradient(115deg,#abedff,#78bfff);
+  box-shadow:inset 0 1px #fffa,0 4px 20px #1598ff29
+}
+#workspace .runsScreen :is(.wf331,.wf336){display:flex;height:100%;align-items:center;flex-wrap:nowrap;white-space:nowrap}
+#workspace .runsScreen .wf332{font-weight:600;white-space:nowrap;font-size:13px}
+#workspace .runsScreen .wf333{height:20px;min-width:20px;justify-content:center}
+#workspace .runsScreen .wf335{align-self:center;height:22px}
+#workspace .runsScreen .wf336{background:transparent;width:34px}
+#workspace .runsScreen .wf337{display:grid;grid-template-columns:1.15fr 1fr 1fr}
+#workspace .runsScreen :is(.wf338,.wf347,.wf349){width:auto;padding:16px;gap:8px}
+#workspace .runsScreen .wf344{gap:8px}
+#workspace .runsScreen .wf340{height:5px}
+#workspace .runsScreen .wf352{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:0;background:none;border:none;position:relative;z-index:2}
+.setting{position:relative}
+.setting>span{display:block;color:#c1d4eb;font-size:12px;font-weight:550;margin:0 0 8px 2px}
+.selector,.choices{border:1px solid #d5eaff38;background:#0e1e35b8;border-radius:13px;box-shadow:inset 0 1px #ffffff0f,0 5px 16px #01102b24}
+#workspace .runsScreen .selector{display:grid;align-items:center;grid-template-columns:36px minmax(0,1fr) 16px;gap:12px;padding:12px 14px;min-height:66px}
+.selector svg{width:16px;height:16px;fill:none;stroke:#b3cae4;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.selector svg:first-child{width:36px;height:36px;padding:8px;border-radius:10px;background:#67cdff1a;stroke:#8fdcff}
+.setting:last-child svg:first-child{background:#b29bff20;stroke:#c9afff}
+.selector section{display:grid;align-content:center;min-width:0}
+.selector svg{display:block;align-self:center}
+.selector b,.selector small{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.selector b{font-size:14px;font-weight:550;line-height:20px}
+#assist .selector small{font:12px/18px "Geist Mono",monospace;color:#adc2db}
+.choosing{z-index:3}
+.choosing .selector{border-color:#83d7ff;box-shadow:0 0 0 3px #79caff21}
+.choices{position:absolute;inset:calc(100% + 6px) 0 auto;padding:6px;transform-origin:center top;background:#172b46f7;box-shadow:0 15px 28px #01081177}
+.choices>*{display:block;padding:10px 12px;font-size:13px}
+.choices b{display:flex;align-items:center;justify-content:space-between;color:#a6e7ff;background:#4ba7f32b;border-radius:8px}
+#workspace .runsScreen :is(.wf363,.wf365,.wf367,.wf372,.wf395,.wf396,.wf398){min-height:30px;flex-wrap:nowrap}
+#workspace .runsScreen .wf394{width:auto;gap:6px}
+#workspace .runsScreen .wf385{flex:1 1 220px}
+#workspace .runsScreen .wf389{min-height:24px}
+@container(max-width:620px){
+ #workspace .runsScreen .wf337{grid-template-columns:1fr 1fr}
+ #workspace .runsScreen .wf349{grid-column:span 2;flex-direction:row;justify-content:space-between;gap:4px;padding:12px;border-left:none;border-top:1px solid var(--line)}
+ #workspace .runsScreen .wf352{grid-template-columns:1fr}
+ #workspace .runsScreen .wf385{flex:auto}
+ #workspace .runsScreen :is(.wf338,.wf347){padding:12px}
+ #workspace .runsScreen .wf330{height:40px}
+ #workspace .runsScreen .wf331{padding-inline:9px}
+}
+#handoff{position:absolute;inset:0;z-index:8;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#174b7f 0%,#101e3e 42%,#060c1f 85%);perspective:860px;perspective-origin:50% 43%}
+.vanish{position:absolute;top:43%;width:100%;height:0;display:grid;place-items:center;transform-style:preserve-3d}
+.vanish>*{position:absolute}
+.orbit{width:76vmin;aspect-ratio:1;border:1px solid #77caff73;border-radius:29%;box-shadow:inset 0 0 34px #458fff29,0 0 22px #55aaff22}
+.receiver{width:29vmin;aspect-ratio:1;transform:translateZ(-740px);display:grid;place-items:center;border:2px solid #aeffff;border-radius:30%;font:600 10vmin Inter;color:#ebffff;background:linear-gradient(140deg,#59ddffaa,#3468f355);box-shadow:0 0 80px #5effff9c,inset 0 0 40px #94f5ff9c}
+.packet{width:clamp(170px,25vw,300px);border:1px solid #bbf2ff91;border-radius:18px;padding:20px;background:linear-gradient(135deg,#446d9fee,#1b2849f2);box-shadow:inset 0 2px #fff3,0 20px 46px #0006;display:grid;gap:8px;font:clamp(10px,1vw,14px) 'Geist Mono',monospace}
+.packet div{display:flex;align-items:center;justify-content:space-between;color:#bbd7eb}
+.packet b{background:#8cddff;color:#092042;padding:6px;border-radius:6px}
+.packet>span{margin:8px 0}
+.packet section{height:4px;border-radius:6px;background:#80e7ffaa}
+.packet section:nth-last-child(2){width:62%;background:#c9afffaa}
+.packet section:last-child{width:80%}
+.transferStatus{position:absolute;bottom:7%;text-align:center;text-shadow:0 2px 14px #000}
+#assist .transferStatus small{font:500 12px 'Geist Mono',monospace;letter-spacing:.14em;color:#93e5ff}
+#assist .transferStatus h2{margin:10px 0;font-size:clamp(22px,3vw,40px)}
+.transferStatus span{color:#b4cbe4}
+#ticketSide{transform-origin:100% 50%}
+#sheet,#workWindow{transform-origin:50% 65%}
+@media(max-height:500px){.transferStatus{bottom:2%}.packet{padding:10px}}
+/* A lit rim and moving reflection make the depth visible during the turn. */
+#assist :is(#sheet,#workWindow,#studio){
+  isolation:isolate;position:relative;
+  box-shadow:inset 0 1px #fff4,0 var(--edge,0px) #445d80,0 24px 80px #02071988;
+}
+#assist :is(#sheet,#workWindow,#studio)::after{
+  content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;
+  background:linear-gradient(125deg,#d9faff70,transparent 30%,#bbddff88 55%,transparent 72%);
+  opacity:var(--glint,0)
+}
+@media(prefers-reduced-motion:no-preference){
+  dialog{
+    transition:transform .32s ease,opacity .26s ease,display .32s allow-discrete,overlay .32s allow-discrete;
+    transform:perspective(950px) translateZ(-260px) rotateY(-26deg) rotateX(-20deg);
+    opacity:0;
+  }
+  dialog[open]{transform:perspective(950px) translateZ(0);opacity:1}
+  @starting-style{
+    dialog[open]{transform:perspective(950px) translateZ(-320px) rotateX(38deg) rotateY(18deg);opacity:0}
+  }
+}

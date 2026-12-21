@@ -1,0 +1,34 @@
+﻿#brief{
+  position:absolute;inset:0;z-index:100;pointer-events:none;
+  background:#10162c50;backdrop-filter:blur(8px);perspective:1200px;
+}
+#brief:not([hidden]){display:grid;place-items:center}
+.briefCard{
+  position:relative;overflow:hidden;isolation:isolate;
+  width:min(940px,92vw);padding:clamp(28px,4vw,58px) min(30vw,320px) clamp(28px,4vw,58px) clamp(28px,4vw,58px);
+  background:radial-gradient(ellipse at 93% 90%,#553d914f,transparent 58%),radial-gradient(circle at 77% 10%,#295b814f,transparent 45%),#0c1123f5;
+  color:#fafbff;border:1px solid #ffffff50;border-radius:30px;
+  box-shadow:inset 0 1px #ffffff25,0 30px 85px #05092155;
+  transform:translateY(calc(var(--tilt)*54px)) rotateX(calc(var(--tilt)*24deg)) rotateY(calc(var(--tilt)*-10deg));
+  font:500 clamp(16px,1.55vw,19px)/1.52 Inter,"Segoe UI",sans-serif;
+}
+.briefCard svg{position:absolute;width:34%;top:50%;right:0;transform:translateY(-50%) rotate(var(--spin));filter:drop-shadow(0 0 10px #789fff55);z-index:-1}
+.briefLabel{display:flex;align-items:center;gap:9px;color:#90f3de;font-size:13px;font-weight:650}
+.briefLabel span{font-size:21px;line-height:1}
+.briefLabel b{padding-left:12px;margin-left:4px;border-left:1px solid #ffffff50;color:#d4dbfb;font-weight:500}
+.briefCard h2{font-size:clamp(30px,3.55vw,48px);font-weight:600;line-height:1.08;letter-spacing:-.045em;margin:.55em 0 .4em;text-wrap:balance}
+.briefCard p{margin:0;color:#c5cee3}
+.briefCard strong{background:none;color:inherit;border-radius:0;font:inherit;padding:0;display:block;margin-top:1.25em;border-left:2px solid #84ead8;padding-left:14px;font-weight:550}
+.briefTrack{position:absolute;bottom:0;left:0;width:100%;height:3px;transform-origin:left;transform:scaleX(var(--progress));background:linear-gradient(90deg,#79f6dc,#a897ff)}
+@media(max-width:740px){
+  .briefCard{padding:32px 24px;border-radius:22px}
+  .briefCard svg{width:230px;right:-84px;top:0;opacity:.22}
+  .briefLabel{font-size:12px;gap:5px}
+}
+@media(max-height:520px){
+  .briefCard{padding:18px 22px;font-size:14px;line-height:1.35}
+  .briefCard h2{font-size:24px;margin:10px 0}
+  .briefCard strong{margin-top:10px}
+  .briefCard svg{opacity:.13}
+}
+

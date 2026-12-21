@@ -1,0 +1,75 @@
+﻿#dock,#assist,#pointer{position:absolute;opacity:0;pointer-events:none}
+/* App artwork from Apple's macOS Sequoia guide, https://support.apple.com/guide/mac-help/mchl110b00b7/15.0/mac/15.0. */
+#dock{display:flex;align-items:end;bottom:12px;left:50%;gap:clamp(7px,1.3vmin,12px);padding:9px 10px 12px;background:#e6e8edc9;border:1px solid #fff9;border-radius:20px;box-shadow:0 6px 24px #15214033,inset 0 0 0 1px #0001;backdrop-filter:blur(20px) saturate(160%)}
+#dock img,#launch{display:block;width:clamp(30px,11vw,56px);aspect-ratio:1;mask-image:none;flex:none}
+#launch{position:relative;transform-origin:bottom;color:white;filter:drop-shadow(0 2px 2px #0003)}
+#launch span{position:absolute;left:50%;transform:translateX(-50%);bottom:114%;background:#272934eb;padding:5px 10px;border-radius:7px;white-space:nowrap;font:500 13px "Segoe UI",sans-serif}
+#launch span:after{content:"";position:absolute;top:100%;left:50%;transform:translateX(-50%);border:5px solid transparent;border-top-color:#272934eb}
+#pointer{position:absolute;opacity:0;pointer-events:none}
+#dock{display:flex;bottom:15px;left:50%;gap:1.6vmin;padding:11px;background:#edf1f7da;border:1px solid #fff;border-radius:22px;box-shadow:0 6px 30px #15214044;backdrop-filter:blur(16px)}
+#dock div,#rail>strong{display:grid;place-items:center;width:clamp(39px,10vw,62px);aspect-ratio:1;border-radius:24%;font:bold clamp(24px,6vw,36px) Arial;color:white;box-shadow:inset 0 1px 2px #fff9,0 2px 4px #0002}
+#dock .finder{background:linear-gradient(95deg,#4fb4fa 46%,#d1efff 47%);color:#182a47}
+#dock .safari{background:linear-gradient(#55d6ff,#0069df);border:4px solid white;border-radius:50%;transform:rotate(-40deg)}
+.mail{background:linear-gradient(#2077ff,#65d4ff)}
+#launch,#rail>strong{background:linear-gradient(140deg,#a390ff,#613cea 65%,#4727c7)}
+#launch{position:relative;transform-origin:bottom}
+#launch span{position:absolute;bottom:112%;background:#272934eb;padding:5px 10px;border-radius:7px;white-space:nowrap;font:500 13px "Segoe UI",sans-serif}
+#dock .notes{background:linear-gradient(#ffce39 26%,white 27%);color:#999}
+.terminal{background:#242730}
+#pointer{top:0;left:0;filter:drop-shadow(0 2px 2px #0005);transform-origin:3px 2px}
+#assist{inset:0;display:grid;grid-template-columns:62px 205px minmax(0,1fr) clamp(190px,17vw,265px);grid-template-rows:40px 1fr;overflow:hidden;background:#fff;color:#22273b;font-size:14px;transform-origin:55% 97%;box-shadow:0 12px 60px #12172d40;--accent:#6045d9;--line:#e6e8f0}
+.titlebar{grid-column:1/-1;background:#f4f4f6;display:grid;place-items:center;position:relative;font-size:13px;font-weight:600;border-bottom:1px solid var(--line)}
+.titlebar .lights{position:absolute;left:16px}
+#rail{background:#191930;color:#c6c6d6;display:flex;align-items:center;flex-direction:column;gap:12px;padding-top:16px}
+#rail>strong{width:36px;font-size:22px;padding:0;margin:0 0 16px}
+#rail>div{display:grid;place-content:center;width:40px;height:40px;border-radius:10px}
+#rail .chosen{background:#7156e9;color:white}
+#menus,#workspace,#inspector{position:relative;min-height:0;overflow:hidden}
+#menus{background:#f8f9fc;border-right:1px solid var(--line)}
+#menus>div,#workspace>div{position:absolute;inset:0 0 auto;padding:14px}
+#assist h3{margin:8px 0 18px;font-size:16px;letter-spacing:-.3px}
+#assist h4{margin:22px 8px 10px;padding-top:20px;border-top:1px solid var(--line);font-size:11px;letter-spacing:1px;color:#717790;text-transform:uppercase}
+.menu{display:flex;align-items:center;gap:10px;height:clamp(31px,5.6vh,42px);padding:0 9px;border-radius:7px;font-size:13px;white-space:nowrap;color:#51566d}
+.menu svg{flex:none}
+.menu.active{background:#ebe7ff;color:#563ac7;font-weight:600}
+#workspace>div{padding:clamp(16px,2.1vw,36px)}
+#assist h2{margin:8px 0 22px;font-size:clamp(22px,2vw,34px);line-height:1.2;letter-spacing:-.7px}
+#assist small,.legend{font-size:13px;color:#69728a}
+#inspector{padding:18px;border-left:1px solid var(--line)}
+#summary div{margin-top:20px}
+#summary small{display:block;margin-bottom:4px}
+.metrics{display:flex;gap:10px;margin:20px 0 30px}
+.metrics div{flex:1;padding:14px;border:1px solid var(--line);border-radius:11px;color:#646981;font-size:12px}
+.metrics b{display:block;font-size:24px;color:#25283a}
+#recent div,#branches div{padding:12px 4px;border-bottom:1px solid var(--line)}
+#branches div{padding-left:16px;border-left:1px solid #dcd9f1}
+#branches small{color:var(--accent);margin-right:12px}
+#epicCard{border:1px solid #d3cbff;background:linear-gradient(120deg,#f1efff,#fafaff);padding:22px;border-radius:15px}
+#epicCard b{color:var(--accent)}
+#assist.boardMode #workspace{grid-column:3/-1}
+.boardMode #inspector{display:none}
+#assist #visual h2{margin-bottom:6px}
+#board{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:22px;align-items:start}
+.column{background:#f4f5f9;border-radius:12px;padding:10px;border-top:3px solid var(--stripe)}
+#assist .column h3{display:flex;justify-content:space-between;align-items:center;margin:3px 2px 12px;font-size:14px}
+.column h3 span{font-size:12px;color:#676d82}
+.capability{padding:12px;background:white;border-radius:8px;box-shadow:0 1px 3px #16204414;margin-top:8px;font-size:13px;font-weight:550;line-height:1.4}
+.capability small{display:block;margin-bottom:5px}
+.capability b{display:table;margin-top:10px;border-radius:5px;font-size:11px;padding:3px 7px;background:#ebe8ff;color:#5843b8}
+.capability .working{background:#e1efff;color:#155bb3}
+.capability .hold{background:#ffe5de;color:#9c381e}
+.fold{padding:13px 3px 2px;color:#596677;font-size:12px}
+@media(max-width:1150px){#board{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){
+#assist{grid-template-columns:48px 184px minmax(0,1fr) 0}
+#inspector{display:none}
+}
+@media(max-width:680px){
+#assist{grid-template-columns:44px minmax(0,1fr)}
+#workspace,#assist.boardMode #workspace{grid-column:2;grid-row:2}
+#menus{position:absolute;left:44px;top:40px;bottom:0;width:190px;z-index:2;box-shadow:6px 0 18px #13173c13}
+#rail>div{width:35px}
+#board{grid-template-columns:1fr}
+.metrics div{padding:7px}
+#assist small{font-size:12px}
+}

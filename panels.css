@@ -1,0 +1,116 @@
+﻿@font-face{font-family:"Geist Mono";src:url(assets/geist-mono.woff2);font-weight:100 900;font-display:swap}
+#workspace{container-type:inline-size}
+#workspace>div{padding:0}
+#workspace #crumbs{padding:0;display:block;border:none}
+#workspace #crumbs span{all:unset}
+#workspace .content{padding:clamp(16px,4.46cqw,40px);font-size:12px;line-height:16px}
+#workspace .content div{min-width:0}
+#workspace .boardPanel{width:100%}
+#workspace .areaGrid{gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(224px,100%),1fr));align-items:start}
+#workspace .goalColumn{width:auto}
+.blockedGroup>div:first-child{background:var(--color-destructive)}
+.totals{flex-wrap:wrap;row-gap:16px}
+.totals>div:first-child>div:first-child{white-space:nowrap}
+#workspace .ticketTable>div:not(.ticketRows),#workspace .ticketLine{display:grid;grid-template-columns:minmax(0,1fr) 112px 86px 80px 42px 22px;gap:8px;min-height:56px;height:auto;padding-block:9px}
+.ticketRows{display:contents}
+#workspace :is(.ticketTable,.ticketLine,.recentTable,.crawlTable)>div>div,#workspace .ticketLine>div{width:auto}
+#workspace .epicRow{background:var(--color-primary-soft)}
+#workspace .statsGrid{display:grid;grid-template-columns:repeat(4,1fr)}
+#workspace :is(.recentTable,.crawlTable)>div{display:grid;grid-template-columns:1.55fr .9fr .9fr .9fr 1.1fr 1fr;height:auto;min-height:44px;gap:10px;padding-block:8px}
+#workspace .progressPanel>div{flex-wrap:wrap}
+#workspace .heading{flex-wrap:wrap}
+@container(max-width:800px){
+
+#workspace :is(.ticketTable>div:not(.ticketRows),.ticketLine){grid-template-columns:1fr 108px 80px 40px}
+#workspace :is(.ticketTable>div:not(.ticketRows),.ticketLine)>div:is(:nth-child(3),:nth-child(6)){display:none}
+#workspace .statsGrid{grid-template-columns:repeat(2,1fr)}
+}
+@container(max-width:640px){
+.heading>div:nth-child(2),.epicGoal>div:last-child{display:none}
+#workspace :is(.ticketTable>div:not(.ticketRows),.ticketLine){grid-template-columns:1fr 96px}
+#workspace :is(.ticketTable>div:not(.ticketRows),.ticketLine)>div:nth-child(n+3){display:none}
+#workspace :is(.recentTable,.crawlTable)>div{grid-template-columns:1fr 76px}
+:is(.recentTable,.crawlTable)>div>div:nth-child(n+3){display:none}
+.totals>div,.filters,.boardPanel>div:first-child,.alerts>div:nth-child(2)>div{flex-wrap:wrap}
+#workspace .content .totals>div{gap:10px}
+#workspace .content .goalCard{width:100%}
+}
+@container(max-width:460px){
+.panelBar>div:nth-child(-n+2),.epicGoal>div:first-child{display:none}
+.panelBar{padding:0 6px}
+#workspace .panelBar>div:nth-child(3){gap:5px;padding:0}
+#workspace .panelBar>div:nth-child(3)>div{font-size:12px}
+#workspace .content .statsGrid>div{padding:10px}
+#workspace .statsGrid>div>div{flex-wrap:wrap}
+#workspace .alerts>div:nth-child(2)>div>div:nth-child(2){min-width:70%}
+}
+#workspace .ticketLine>div{opacity:1}
+#workspace .ticketLine{--tag:var(--color-muted-foreground)}
+#workspace .ticketLine.working{--tag:var(--color-primary)}
+#workspace .ticketLine.blocked{--tag:var(--color-destructive)}
+#workspace .ticketLine.verified{--tag:var(--color-success)}
+#workspace .ticketLine>div:nth-child(2)>div{background:color-mix(in srgb,var(--tag) 12%,transparent);white-space:nowrap}
+#workspace .ticketLine>div:nth-child(2)>div>div:first-child{background:var(--tag)}
+#workspace .ticketLine>div:nth-child(2)>div>div:last-child{color:var(--tag)}
+.ticketTable>div:nth-child(2)>div:nth-child(4)>div:last-child{display:none}
+#workspace .ticketLine>div:first-child>div:last-child>div:last-child{overflow:hidden}
+#workspace .ticketLine>div:first-child>div:last-child>div:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}
+@container(max-width:640px){
+#workspace .content .totals>div:last-child{display:grid;grid-template-columns:1fr 1fr;width:100%;gap:16px}
+.totals>div:last-child>div:nth-child(4){display:none}
+#workspace .ticketLine>div:first-child>div:last-child>div:last-child>div:not(:first-child){display:none}
+#workspace .ticketLine>div:first-child>div:last-child>div:first-child{white-space:normal;line-height:18px;height:auto}
+#workspace .ticketLine>div:first-child>div:first-child{display:none}
+#workspace .ticketLine>div:first-child{gap:4px}
+#workspace .content .ticketTable>div:not(.ticketRows),#workspace .content .ticketLine{grid-template-columns:1fr 105px;padding-inline:8px}
+#workspace .goalCard>div:last-child{flex-wrap:wrap}
+}
+@container(max-width:400px){
+#workspace .content .heading>div:first-child>div:first-child{flex-wrap:wrap}
+#workspace .content .alerts>div:nth-child(2)>div{height:auto;min-height:84px;padding:12px}
+#workspace .content .alerts>div:nth-child(2)>div>div:last-child{display:none}
+#workspace .content .statsGrid{gap:6px}
+}
+@container(min-width:641px) and (max-width:880px){
+#workspace :is(.recentTable,.crawlTable)>div{grid-template-columns:1fr 90px 105px 96px}
+:is(.recentTable,.crawlTable)>div>:is(:nth-child(4),:nth-child(5)){display:none}
+}
+@container(min-width:881px){
+#workspace :is(.recentTable,.crawlTable)>div{grid-template-columns:1fr 84px 104px 126px 96px 90px}
+}
+@container(max-width:640px){
+#workspace .content .alerts>div:nth-child(2)>div{height:auto;min-height:84px;padding:12px}
+#workspace .content .alerts>div:nth-child(2)>div>div:last-child{display:none}
+}
+
+/* Paper places its spacer on different sides of search across exports.
+   Keep the field and the trailing panel toggle together on every screen. */
+#workspace .panelBar>:is(.pp13,.ch9,.wf267){
+  order:1;
+  margin-left:auto;
+  width:clamp(204px,30cqw,300px);
+  display:flex;
+  align-items:center;
+}
+#workspace .panelBar>:last-child{order:2}
+#workspace .panelBar svg{display:block;flex-shrink:0}
+@container(max-width:680px){
+  #workspace .panelBar>:is(.pp13,.ch9,.wf267){
+    width:34px;
+    justify-content:center;
+    padding:0;
+  }
+  #workspace .panelBar>:is(.pp13,.ch9,.wf267)>div{display:none}
+}
+@container(max-width:520px){
+  #workspace .panelBar>:nth-child(-n+2){display:none}
+  #workspace .panelBar{padding-inline:10px}
+  #workspace .panelBar>:nth-child(3){padding:0;gap:6px}
+}
+@container(max-width:365px){
+  #workspace .panelBar>:is(.pp3,.ch3,.wf262)>:nth-child(-n+2){display:none}
+}
+@container(max-width:520px){
+  #workspace .panelBar.wf236 .wf39{margin-left:auto;padding-inline:8px}
+  #workspace .panelBar.wf236 .wf40{display:none}
+}

@@ -1,0 +1,77 @@
+﻿#assist{--radius-xs:4px;--radius-sm:6px;--radius-md:8px;--radius-lg:12px;--radius-menu:10px;--color-shadow-popover:#0008;--color-shadow-overlay:#0009}
+#ticketSide{grid-column:4;grid-row:1;overflow:hidden;min-height:0;background:var(--color-shell);container-type:inline-size}
+#ticketSide .sideContent{width:100%;padding:16px}
+#ticketSide .generated{padding:14px;width:auto;border-radius:12px}
+#ticketSide div,#workOverlay div,#workspace :is(.labScreen,.issuesScreen,.runsScreen) div{max-width:100%;min-width:0}
+#generate{background:var(--color-primary-soft);color:var(--accent);padding:11px 12px;border-radius:8px;font-size:13px;font-weight:600;margin:12px 0}
+#assist .picked{background:var(--color-primary-soft);box-shadow:inset 3px 0 var(--accent)}
+#workOverlay{position:absolute;inset:0;display:grid;place-items:center;background:#000b;z-index:6}
+#workWindow{width:min(96vw,1500px);max-height:92dvh;overflow:hidden;border-radius:16px;container-type:inline-size}
+#workWindow .dialogBox{margin:auto;height:auto}
+#workWindow .verify{width:100%}
+#workWindow .testNotes{width:30%;max-width:400px}
+#workWindow .outcomes>div{background:transparent}
+#workWindow .outcomes>div>div:first-child{background:var(--color-subtle-foreground)}
+#workWindow .outcomes>div>div:last-child{color:var(--color-muted-foreground)}
+#workWindow .outcomes>div.chosen{--tint:var(--color-success);background:color-mix(in srgb,var(--tint) 14%,transparent)}
+#workWindow .outcomes>div.chosen:nth-child(2){--tint:var(--color-warning)}
+#workWindow .outcomes>div.chosen:nth-child(3){--tint:var(--color-destructive)}
+#workWindow .outcomes>div.chosen>div:first-child{background:var(--tint)}
+#workWindow .outcomes>div.chosen>div:last-child{color:var(--tint)}
+.wf69{background:linear-gradient(to right,var(--accent) var(--checked),var(--color-input) var(--checked))}
+.wf69>*{display:none}
+#workWindow .checkRow{background:none;flex-wrap:wrap}
+#workWindow .checkRow.checked{background:var(--color-muted)}
+.checkRow>.wf80{min-width:min(100%,230px)!important}
+.finishChecks{background:var(--accent);padding:9px 14px;border-radius:7px;color:black;font-weight:600}
+#ticketSide .sideContent>div,.wf43>div,.verify .outcomes{flex-wrap:wrap}
+@media(max-width:1100px){
+ #ticketSide{position:absolute;inset:6px 0 6px auto;width:min(410px,90vw);border-left:1px solid var(--line);box-shadow:-14px 0 60px #000b;z-index:3}
+}
+@container(max-width:1040px){
+ #workWindow .verifyBody{flex-direction:column}
+ #workWindow .testNotes{width:100%}
+ #workWindow .dialogBox div{flex-wrap:wrap;overflow-wrap:break-word}
+}
+@container(max-width:840px){
+ #workspace :is(.labScreen,.issuesScreen,.runsScreen) div{height:auto;flex-wrap:wrap;white-space:normal;overflow-wrap:break-word}
+ #workspace :is(.labScreen,.issuesScreen,.runsScreen) .queue>div{padding-block:12px}
+}
+@container(max-width:540px){
+ #workspace :is(.labScreen,.issuesScreen,.runsScreen) :is(.queue>div,.issueTarget,.runTarget){flex-direction:column;align-items:start;gap:8px}
+ #workWindow .dialogBox>div{padding:12px}
+ #workWindow .checkRow{flex-direction:column;align-items:start;padding:10px}
+ #workWindow .checks{padding:0}
+ #workWindow .dialogBox div{height:auto;white-space:normal}
+ #workWindow .outcomes>div{min-height:28px}
+}
+#assist [hidden]{display:none!important}
+#ticketSide .wf154{display:none}
+#ticketSide .wf108{display:grid;grid-template-columns:repeat(2,1fr)}
+#ticketSide .wf137>.wf32{flex-wrap:wrap}
+#ticketSide .wf43 .wf8>div:last-child,.labTicket>div:nth-child(3){background:var(--color-muted)}
+#ticketSide .wf43 .wf8>div:last-child>div:last-child,.labTicket>div:nth-child(3)>div:last-child{color:var(--color-muted-foreground)}
+#ticketSide .reviewed .wf43 .wf8>div:last-child>div:last-child{color:var(--color-success)}
+#ticketSide .reviewed .wf43+.wf43 .wf8>div:last-child>div:last-child{color:var(--color-destructive)}
+.labTicket.reviewed>div:nth-child(3)>div:last-child{color:var(--color-warning)}
+.focusChecks{border-top:1px solid var(--line);padding-top:12px}
+.focusChecks ol{padding-left:18px;margin:6px 0}
+.focusChecks li{margin:8px 0;color:var(--color-muted-foreground)}
+#workWindow .wf226{display:grid;grid-template-columns:repeat(4,1fr)}
+#workWindow .wf228{background:var(--color-card);padding:16px;display:grid;gap:8px;align-content:center;color:var(--color-muted-foreground);height:auto}
+.wf228 b{color:var(--color-foreground);font-size:15px}
+.wf228 span:first-child{color:var(--color-success)}
+.wf228 strong{background:none;color:var(--accent);margin:0;padding:0;font:500 12px Inter}
+@container(max-width:720px){
+ #workWindow .wf226{grid-template-columns:repeat(2,1fr)}
+ #workWindow .wf228{padding:10px}
+}
+@container(max-width:520px){
+ #workspace .content .queue>div:not(:first-child){display:flex;flex-direction:column;align-items:start;gap:6px}
+ #workspace .content .queue>div:not(:first-child)>div{flex:auto}
+ #workspace :is(.labScreen,.issuesScreen,.runsScreen) div{overflow-wrap:normal}
+}
+#workWindow .draft :is(.wf188,.wf189,.wf182){white-space:pre-wrap;overflow-wrap:anywhere}
+#workWindow .draft :is(.wf190,.wf180){height:auto;min-height:28px;flex-wrap:wrap}
+#workWindow .draft .wf184{height:auto}
+#workWindow .draft .wf183{height:auto}

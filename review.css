@@ -1,0 +1,48 @@
+﻿#assist{--color-terminal-ansi-red:#ff7b72;--color-terminal-ansi-green:#56d68a;--color-popover:#1a1a1d;--font-mono:"Geist Mono";--font-sans:Inter}
+#pointer{z-index:10}
+#veil{position:absolute;inset:0;display:grid;place-items:center;z-index:5;background:#000a;visibility:hidden}
+#sheet{width:min(900px,94vw);height:89dvh;overflow:hidden;position:relative;border-radius:14px;container-type:inline-size}
+#details{position:relative}
+.detail{width:100%;position:absolute!important;inset:0 0 auto;background:var(--color-popover);border:1px solid var(--color-border-strong);border-radius:14px;min-height:0}
+#dismiss{position:absolute;right:8px;top:8px;background:var(--color-input);border:1px solid var(--line);border-radius:9px;font-size:21px;width:32px;text-align:center}
+.detail>div:first-child{padding-right:52px}
+#sheet:has(.detail[style*="inherit"]) {box-shadow:0 12px 40px #0005;background:var(--color-popover)}
+.reviewTabs{display:flex;flex-wrap:wrap;gap:6px;border-bottom:1px solid var(--line);padding-bottom:14px}
+.reviewTabs>div{padding:9px 13px;border-radius:8px;color:var(--color-muted-foreground);font-weight:500;font-size:14px}
+.reviewTabs .selected{background:var(--color-input);color:var(--color-foreground)}
+#scenarios .content{display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto auto auto auto}
+.scenarioList{grid-column:1;grid-row:4;align-self:start}
+.focusRow{background:var(--color-muted)}
+#workspace :is(#news,#plan,#scenarios) .content>div{width:auto;max-width:100%}
+#workspace :is(#news,#plan,#scenarios) .content div,.detail div{max-width:100%;min-width:0}
+#workspace .scenarioStats{flex-wrap:wrap}
+@container(max-width:760px){
+:is(.scenarioList,.detail,.scenarioStats,#plan .content,#news .content) div{flex-shrink:1;flex-wrap:wrap;overflow-wrap:break-word;height:auto}
+:is(.scenarioList,.detail,#plan .content,#news .content) svg{flex-shrink:0}
+#workspace .reviewTabs>div{padding:8px;font-size:13px}
+}
+@container(max-width:520px){
+:is(.scenarioList,.detail,#plan .content,#news .content) div{white-space:normal;word-break:normal;overflow-wrap:anywhere}
+#workspace .reviewTabs{display:grid;grid-template-columns:1fr 1fr}
+#workspace .content .scenarioStats{display:none}
+}
+.planSummary .ch266{flex-grow:2}
+.planSummary .ch267+.ch265{flex-grow:11}
+@container(max-width:680px){
+ .reviewTabs+div,.scenarioList{min-width:0}
+ #workspace :is(.scenarioList,#news) :is(.ch71,.ch96,.ch427){display:flex;flex-flow:column;align-items:start;gap:8px;padding:14px}
+ #workspace :is(.scenarioList,#news) :is(.ch75,.ch103,.ch428){flex:auto;width:100%}
+ #workspace .scenarioList .ch64{padding:10px;height:auto}
+ .scenarioList .ch64 :is(.ch11,.ch67){display:none}
+ #workspace .planSummary .ch258{display:grid;grid-template-columns:1fr 1fr}
+ #workspace #plan :is(.ch33,.ch292){flex-direction:column}
+ #workspace #plan :is(.ch33,.ch292)>div{width:100%;flex:auto}
+ #workspace .content .ch258>div{padding:14px}
+ #workspace :is(#plan,#news) .content :is(.ch18,.ch128,.ch49){flex-wrap:wrap}
+ #workspace .content .ch405{display:grid;grid-template-columns:1fr 1fr}
+ #workspace .content .ch405>div{width:auto}
+ .detail .ch171>div{display:block;padding:8px}
+ .detail .ch171>div>div{width:auto;overflow-wrap:normal}
+ .detail .ch171{gap:4px}
+ .detail .ch165{padding:12px}
+}

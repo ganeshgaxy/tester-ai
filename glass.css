@@ -1,0 +1,117 @@
+﻿/* Translucent surfaces share a single light field behind the application. */
+#camera{position:absolute;inset:0;pointer-events:none}
+#assist{
+ --color-shell:#10182bd9;--color-panel:#14223ba6;--color-card:#cadfff0c;
+ --color-muted:#b6d6ff14;--color-input:#b6d6ff21;--color-background:#06102273;
+ --color-border:#d2e6ff20;--color-border-strong:#d2e6ff35;
+ --color-popover:#15223dc7;--color-foreground:#f6f9ff;
+ --color-muted-foreground:#c0cde0;--color-subtle-foreground:#a1b3d0;
+ --color-primary:#84d5ff;--color-primary-soft:#399ef537;
+ --color-success:#68eec4;--color-destructive:#ff929d;--radius-card:18px;
+ background:
+ radial-gradient(ellipse at var(--beam,18%) -8%,#3b86b58a,transparent 46%),
+ radial-gradient(ellipse at calc(112% - var(--beam,18%)) 98%,#7156bc75,transparent 46%),
+ radial-gradient(ellipse at 49% 110%,#1e848654,transparent 43%),
+ linear-gradient(130deg,#0d182e,#101528 60%,#171d37);
+ box-shadow:inset 0 1px 0 #ffffff30,0 0 0 50px #091327;
+}
+#workspace,#ticketSide,#sheet,#workWindow,.dialogBox,#studio{
+ border:1px solid #d3ecff30;box-shadow:inset 0 1px #ffffff12,0 15px 48px #02061c40;
+}
+#workspace{background:linear-gradient(145deg,#d2eaff0b,#040b1e36),#08122669;border-radius:20px}
+#workspace #crumbs{background:#13253cba;backdrop-filter:blur(20px) saturate(145%)}
+#menus,#rail,#ticketSide{background:transparent}
+#rail .chosen,.menu.active{background:linear-gradient(115deg,#57b7ff3d,#90bbff19);box-shadow:inset 0 0 0 1px #aee4ff38,inset 0 1px #ffffff2b,0 4px 16px #04132721;color:white}
+#rail .chosen:before{background:#84e6ff;box-shadow:0 0 14px #5ad7ff}
+.menu{color:#c6d5e9}
+#ticketSide{margin:0 6px;border-radius:18px;background:#1a2c4645}
+#assist :is(.progressPanel,.epicGoal,.boardPanel,.statsGrid>div,.goalCard,.planSummary,.testCases,.queue,.scenarioList){
+ background:linear-gradient(130deg,#c7e9ff0e,#dadcff03),#12203955;
+ border:1px solid var(--color-border);box-shadow:inset 0 1px #ffffff0c,0 7px 22px #0001;border-radius:16px;
+}
+#assist .goalCard{background:#08152866;border-radius:12px}
+#assist .picked{background:linear-gradient(95deg,#269ef442,#6ad3ff13);box-shadow:inset 3px 0 var(--accent)}
+#veil,#workOverlay,#automation{
+ background:#04091d5c;backdrop-filter:blur(13px) saturate(140%);
+}
+#assist #sheet,#assist #workWindow,#studio{
+ background:linear-gradient(135deg,#405f8080,#1b2841b3 48%,#3d335c99);
+ border-radius:22px;box-shadow:0 22px 90px #0007,inset 0 1px #fff3;
+}
+#assist .dialogBox,#assist .detail{background:#0d192e85;box-shadow:inset 0 1px #fff1}
+#workWindow:has(.draft:not([hidden])){width:min(760px,94vw)}
+#workWindow:has(.result:not([hidden])){width:min(1040px,94vw)}
+#assist .outcomes>div,#assist .outcomes{border-radius:8px}
+#workspace #shimmer{inset:60px 0 0;padding:5%;background:#13233b;z-index:1;display:grid;align-content:start;gap:20px;overflow:hidden}
+#shimmer>*{border-radius:10px;height:24px;background:linear-gradient(105deg,#9ad1ff12 32%,#acd6ff40 50%,#9ad1ff12 68%);background-size:230% 100%;background-position:calc(120% - var(--sweep)) 0}
+#shimmer>div:first-child{width:37%;height:34px}
+#shimmer>div:nth-child(2){width:66%;height:14px}
+#shimmer>section{height:16vh;border-radius:18px}
+#shimmer>div:nth-child(n+4){height:7vh}
+#automation{display:grid;place-items:center;position:absolute;inset:0;z-index:7}
+#studio{width:min(850px,92vw);padding:clamp(20px,3vw,40px);font-size:14px}
+.buildMeta,.buildFoot,.buildColumns,#stages,#jobs>div{display:flex;align-items:center;gap:12px}
+.buildMeta{color:#d0dff2;font-weight:500}
+.buildMeta img{width:29px;mask-image:none}
+.buildMeta small{margin-left:auto;border:1px solid var(--line);border-radius:25px;padding:4px 12px}
+#assist #studio h2{margin:24px 0 5px;letter-spacing:-.04em;font-size:clamp(24px,3vw,36px)}
+#studio h2 span,.buildCaption{color:#b4c6df}
+.buildColumns{align-items:stretch;margin:26px 0}
+#specFiles{display:grid;gap:5px;align-content:center;font:12px 'Geist Mono',monospace}
+#specFiles>div{display:flex;align-items:center;gap:9px;padding:10px 12px;color:#c4cfe4}
+#specFiles>div:last-child{background:#b3e1ff16;border-radius:9px}
+.editor,#jobs,#runSummary{background:#050f2180;border:1px solid var(--line);border-radius:14px;min-width:0}
+.editor{flex:1}
+.editor>div{padding:12px 16px;border-bottom:1px solid var(--line);color:#bfcbdf;font-size:13px}
+#snippet{font:13px/1.95 'Geist Mono',monospace;white-space:pre-wrap;overflow-wrap:anywhere;min-height:155px;margin:15px;color:#a6e3ff}
+#snippet.loading{background:repeating-linear-gradient(#b8dfff19 0 12px,transparent 12px 25px)}
+.buildFoot{justify-content:space-between;color:#cedeef}
+#sendCI{background:linear-gradient(110deg,#97eaff,#73baff);color:#071e36;padding:13px 22px;border-radius:13px;box-shadow:0 6px 26px #40b7ff35,inset 0 1px #fff7}
+#stages{margin:30px 0 22px;display:grid;grid-template-columns:repeat(4,1fr)}
+#stages>div{display:flex;align-items:center;gap:9px;color:#bfcee2}
+#stages>div:not(:last-child):after{content:'';flex:1;height:1px;background:#cbe9ff38}
+#stages span,#specFiles span{display:inline-grid;place-items:center;border:1px solid currentColor;width:23px;height:23px;border-radius:50%;font-size:13px}
+#studio .built span{color:var(--color-success)}
+#studio .failed span,#runSummary b{color:#ffabb2}
+#studio .live span{color:#65deff;box-shadow:0 0 16px #49bfff66}
+#jobs{padding:6px 20px}
+#jobs>div{padding:16px 0;display:grid;grid-template-columns:90px 1fr 146px}
+#jobs span{justify-self:end;font:12px 'Geist Mono',monospace}
+#jobs>div+div{border-top:1px solid var(--line)}
+#jobs>div>div{background:#bedcff20;height:6px;border-radius:6px;overflow:hidden}
+#jobs>div>div>div{height:100%;background:#7dd8ff}
+#jobs .failed>div>div{background:linear-gradient(to right,#68eec4 80%,#ff929d 80%)}
+#runSummary{padding:16px 20px;margin-top:18px;min-height:112px;line-height:1.75}
+#runSummary small{font-family:'Geist Mono',monospace}
+@media(max-width:1100px){
+ #ticketSide,#menus{background:#11223aef;backdrop-filter:blur(22px)}
+}
+@media(max-width:760px){
+ .buildColumns{flex-direction:column;margin:15px 0}
+ #specFiles{gap:0}
+ #specFiles>div{padding:4px 6px}
+ #specFiles span{width:18px;height:18px}
+ #snippet{font-size:11px;line-height:1.55;min-height:122px;margin:9px}
+ #sendCI{padding:11px 12px;white-space:nowrap}
+ .buildFoot{font-size:12px}
+ #stages{grid-template-columns:1fr 1fr;margin:18px 0}
+ #jobs{padding:4px 12px}
+ #jobs>div{grid-template-columns:1fr auto;gap:6px}
+ #jobs>div>div{grid-row:2;grid-column:span 2}
+ #runSummary{padding:12px;line-height:1.5}
+}
+@media(max-height:650px){
+ #studio{padding:14px}
+ #assist #studio h2{margin-top:8px;font-size:23px}
+ #specFiles>div{padding:3px}
+ .buildColumns,#stages{margin:9px 0}
+ #jobs>div{padding:7px 0}
+ #runSummary{min-height:70px;margin-top:8px}
+}
+@media(max-height:520px){
+ .buildMeta,.buildCaption,#specFiles{display:none}
+ #snippet{min-height:100px;font-size:11px;line-height:1.45}
+ #runSummary{font-size:12px;line-height:1.35}
+}
+@media(prefers-reduced-motion:reduce){#sheet,#workWindow{scale:1!important}}
+

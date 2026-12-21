@@ -1,0 +1,253 @@
+/* Paper Features panels, with duplicate declarations shared across templates. */
+#workspace{
+--color-thumb:#D4D4D8;
+--color-shadow-raised:#00000001;
+--radius-xs:4px;
+--radius-sm:6px;
+--radius-control-xs:7px;
+--radius-md:8px;
+--radius-menu:10px;
+--radius-lg:12px;
+--radius-card:14px;
+--radius-xl:16px;
+--radius-shell:20px;
+--radius-full:9999px;
+}
+.pp0{align-items:center;border-bottom-color:var(--color-border);border-bottom-style:solid;border-bottom-width:1px;display:flex;flex-shrink:0;gap:4px;height:60px;padding-inline:16px;}
+.pp1{align-items:center;border-radius:8px;display:flex;flex-shrink:0;height:32px;justify-content:center;width:32px;}
+.pp2{display:inline-block;flex-shrink:0;}
+.pp3{align-items:center;display:flex;gap:10px;padding-left:12px;}
+.pp4{color:var(--color-subtle-foreground);display:inline-block;font-family:"Inter", system-ui;font-size:15px;line-height:18px;}
+.pp5{color:var(--color-border-strong);display:inline-block;font-family:"Inter", system-ui;font-size:15px;line-height:18px;}
+.pp6{color:var(--color-foreground);display:inline-block;font-family:"Inter", system-ui;font-size:15px;font-weight:500;line-height:18px;}
+.pp7{flex-basis:0%;flex-grow:1;}
+.pp8{color:var(--color-subtle-foreground);font-family:"Inter", system-ui;font-size:15px;line-height:18px;}
+.pp9{color:var(--color-border-strong);font-family:"Inter", system-ui;font-size:15px;line-height:18px;}
+.pp10{color:var(--color-subtle-foreground);font-family:"Geist Mono", system-ui;font-size:14px;line-height:18px;}
+.pp11{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:15px;font-weight:500;line-height:18px;}
+.pp12{align-self:stretch;flex-basis:0%;flex-grow:1;}
+.pp13{align-items:center;background-color:var(--color-muted);border-color:var(--color-border);border-radius:var(--radius-md);border-style:solid;border-width:1px;display:flex;flex-shrink:0;gap:8px;height:34px;margin-right:4px;padding-left:10px;padding-right:6px;width:300px;}
+.pp14{flex-shrink:0;display:inline-block;}
+.pp15{color:var(--color-subtle-foreground);flex-basis:0%;flex-grow:1;font-family:"Inter", system-ui;font-size:13px;line-height:16px;}
+.pp16{align-items:center;border-color:var(--color-border-strong);border-radius:var(--radius-xs);border-style:solid;border-width:1px;display:flex;flex-shrink:0;height:22px;justify-content:center;width:22px;}
+.pp17{color:var(--color-muted-foreground);font-family:"Geist Mono", system-ui;font-size:12px;line-height:16px;}
+.pp18{flex-basis:0%;flex-grow:1;min-width:0px;}
+.pp19{display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:20px;padding:40px;}
+.pp20{display:flex;flex-direction:column;gap:8px;padding-bottom:12px;}
+.pp21{color:var(--color-foreground);display:inline-block;font-family:"Inter", system-ui;font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:34px;}
+.pp22{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:15px;line-height:22px;}
+.pp23{display:flex;flex-shrink:0;gap:12px;padding-top:4px;}
+.pp24{background-color:var(--color-card);border-color:var(--color-border);border-radius:var(--radius-card);border-style:solid;border-width:1px;display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:12px;padding:18px;}
+.pp25{align-items:center;display:flex;justify-content:space-between;}
+.pp26{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:16px;}
+.pp27{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:32px;font-weight:600;letter-spacing:-0.03em;line-height:36px;}
+.pp28{color:var(--color-subtle-foreground);font-family:"Inter", system-ui;font-size:13px;line-height:16px;}
+.pp29{align-items:center;display:flex;gap:10px;}
+.pp30{background-color:var(--color-primary);border-radius:calc(infinity * 1px);box-shadow:#5BB8FF33 0px 0px 0px 3px;flex-shrink:0;height:8px;width:8px;}
+.pp31{align-items:baseline;display:flex;gap:10px;}
+.pp32{color:var(--color-success);font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:16px;}
+.pp33{display:flex;flex-direction:column;flex-shrink:0;gap:12px;padding-top:12px;}
+.pp34{align-items:center;display:flex;gap:8px;padding-inline:4px;}
+.pp35{color:var(--color-subtle-foreground);font-family:"Inter", system-ui;font-size:13px;font-weight:500;letter-spacing:0.06em;line-height:16px;text-transform:uppercase;}
+.pp36{align-items:center;background-color:#F871711A;border-radius:calc(infinity * 1px);display:flex;height:18px;justify-content:center;min-width:18px;padding-inline:5px;}
+.pp37{color:var(--color-destructive);font-family:"Inter", system-ui;font-size:11px;font-weight:600;line-height:14px;}
+.pp38{background-color:var(--color-card);border-color:var(--color-border);border-radius:var(--radius-card);border-style:solid;border-width:1px;display:flex;flex-direction:column;overflow:clip;}
+.pp39{align-items:center;border-bottom-color:var(--color-border);border-bottom-style:solid;border-bottom-width:1px;display:flex;gap:14px;padding-block:16px;padding-inline:18px;}
+.pp40{align-items:center;background-color:#F871711A;border-radius:var(--radius-md);display:flex;flex-shrink:0;height:32px;justify-content:center;width:32px;}
+.pp41{display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:4px;min-width:0px;}
+.pp42{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:15px;font-weight:500;line-height:20px;}
+.pp43{color:var(--color-subtle-foreground);display:-webkit-box;font-family:"Geist Mono", system-ui;font-size:12px;line-height:16px;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:1;}
+.pp44{align-items:center;border-color:var(--color-border-strong);border-radius:var(--radius-md);border-style:solid;border-width:1px;display:flex;flex-shrink:0;gap:6px;height:32px;padding-inline:12px;}
+.pp45{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:16px;}
+.pp46{align-items:center;background-color:#FBBF241A;border-radius:var(--radius-md);display:flex;flex-shrink:0;height:32px;justify-content:center;width:32px;}
+.pp47{align-items:center;display:flex;gap:14px;padding-block:16px;padding-inline:18px;}
+.pp48{align-items:center;border-top-color:var(--color-border);border-top-style:solid;border-top-width:1px;display:flex;gap:14px;padding-block:16px;padding-inline:18px;}
+.pp49{align-items:center;background-color:color-mix(in srgb,var(--color-destructive) 10%, transparent);border-radius:8px;display:flex;flex-shrink:0;height:32px;justify-content:center;width:32px;}
+.pp50{color:var(--color-foreground);display:inline-block;font-family:"Inter", system-ui;font-size:15px;font-weight:500;line-height:20px;}
+.pp51{align-items:center;border-color:var(--color-border-strong);border-radius:8px;border-style:solid;border-width:1px;display:flex;flex-shrink:0;gap:6px;height:32px;padding-inline:12px;}
+.pp52{color:var(--color-foreground);display:inline-block;font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:16px;}
+.pp53{align-items:center;background-color:color-mix(in srgb,var(--color-primary) 12%, transparent);border-radius:8px;display:flex;flex-shrink:0;height:32px;justify-content:center;width:32px;}
+.pp54{color:var(--color-subtle-foreground);display:inline-block;font-family:"Geist Mono", system-ui;font-size:12px;line-height:16px;}
+.pp55{align-items:center;display:flex;justify-content:space-between;padding-inline:4px;}
+.pp56{color:var(--color-primary);font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:16px;}
+.pp57{background-color:var(--color-card);border-color:var(--color-border);border-radius:var(--radius-menu);border-style:solid;border-width:1px;display:flex;flex-direction:column;overflow:clip;}
+.pp58{align-items:center;border-bottom-color:var(--color-border);border-bottom-style:solid;border-bottom-width:1px;display:flex;flex-shrink:0;gap:14px;height:38px;padding-inline:16px;}
+.pp59{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;width:64px;}
+.pp60{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;width:96px;}
+.pp61{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;width:130px;}
+.pp62{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;text-align:right;width:72px;}
+.pp63{align-items:center;border-bottom-color:var(--color-border);border-bottom-style:solid;border-bottom-width:1px;display:flex;flex-shrink:0;gap:14px;height:56px;padding-inline:16px;}
+.pp64{align-items:center;display:flex;flex-basis:0%;flex-grow:1;gap:10px;min-width:0px;}
+.pp65{align-items:center;background-color:var(--color-muted);border-radius:var(--radius-xs);display:flex;flex-shrink:0;height:20px;padding-inline:5px;}
+.pp66{color:var(--color-muted-foreground);font-family:"Geist Mono", system-ui;font-size:11px;line-height:14px;}
+.pp67{color:var(--color-foreground);display:-webkit-box;flex-basis:0%;flex-grow:1;font-family:"Inter", system-ui;font-size:14px;line-height:18px;min-width:0px;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:1;}
+.pp68{display:flex;flex-shrink:0;width:64px;}
+.pp69{align-items:center;border-color:var(--color-border-strong);border-radius:var(--radius-sm);border-style:solid;border-width:1px;display:flex;height:22px;padding-inline:8px;}
+.pp70{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:12px;font-weight:500;line-height:16px;}
+.pp71{display:flex;flex-shrink:0;width:96px;}
+.pp72{align-items:center;background-color:var(--color-primary-soft);border-radius:var(--radius-sm);display:flex;gap:6px;height:22px;padding-inline:8px;}
+.pp73{color:var(--color-primary);font-family:"Inter", system-ui;font-size:12px;font-weight:500;line-height:16px;}
+.pp74{display:flex;flex-direction:column;flex-shrink:0;gap:6px;width:130px;}
+.pp75{display:flex;justify-content:space-between;}
+.pp76{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:13px;line-height:16px;}
+.pp77{color:var(--color-subtle-foreground);font-family:"Geist Mono", system-ui;font-size:12px;line-height:16px;}
+.pp78{background-color:var(--color-input);border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;height:4px;}
+.pp79{background-color:var(--color-primary);border-radius:calc(infinity * 1px);height:4px;width:60%;}
+.pp80{color:var(--color-muted-foreground);flex-shrink:0;font-family:"Geist Mono", system-ui;font-size:12px;line-height:16px;width:96px;}
+.pp81{color:var(--color-muted-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;text-align:right;width:72px;}
+.pp82{align-items:center;background-color:#4ADE801A;border-radius:var(--radius-sm);display:flex;gap:6px;height:22px;padding-inline:8px;}
+.pp83{background-color:var(--color-success);border-radius:calc(infinity * 1px);flex-shrink:0;height:6px;width:6px;}
+.pp84{color:var(--color-success);font-family:"Inter", system-ui;font-size:12px;font-weight:500;line-height:16px;}
+.pp85{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:13px;line-height:16px;}
+.pp86{background-color:var(--color-success);border-radius:calc(infinity * 1px);height:4px;width:100%;}
+.pp87{align-items:center;background-color:#F871711A;border-radius:var(--radius-sm);display:flex;gap:6px;height:22px;padding-inline:8px;}
+.pp88{background-color:var(--color-destructive);border-radius:calc(infinity * 1px);flex-shrink:0;height:6px;width:6px;}
+.pp89{color:var(--color-destructive);font-family:"Inter", system-ui;font-size:12px;font-weight:500;line-height:16px;}
+.pp90{background-color:var(--color-destructive);border-radius:calc(infinity * 1px);height:4px;width:20%;}
+.pp91{align-items:center;display:flex;flex-shrink:0;gap:14px;height:56px;padding-inline:16px;}
+.pp92{align-items:center;background-color:var(--color-input);border-radius:var(--radius-sm);display:flex;gap:6px;height:22px;padding-inline:8px;}
+.pp93{background-color:var(--color-subtle-foreground);border-radius:calc(infinity * 1px);flex-shrink:0;height:6px;width:6px;}
+.pp94{background-color:var(--color-subtle-foreground);border-radius:calc(infinity * 1px);height:4px;width:40%;}
+.pp95{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;text-align:right;width:56px;}
+.pp96{flex-shrink:0;padding-left:12px;width:130px;}
+.pp97{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;text-align:right;width:84px;}
+.pp98{align-items:center;border-bottom-color:var(--color-border);border-bottom-style:solid;border-bottom-width:1px;display:flex;flex-shrink:0;gap:14px;height:52px;padding-inline:16px;}
+.pp99{color:var(--color-muted-foreground);flex-shrink:0;font-family:"Geist Mono", system-ui;font-size:13px;line-height:16px;text-align:right;width:56px;}
+.pp100{align-items:center;display:flex;flex-shrink:0;gap:8px;padding-left:12px;width:130px;}
+.pp101{background-color:var(--color-primary);border-radius:calc(infinity * 1px);flex-shrink:0;height:6px;width:6px;}
+.pp102{color:var(--color-muted-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;text-align:right;width:84px;}
+.pp103{align-items:center;display:flex;flex-basis:0px;flex-grow:1;gap:8px;min-width:0px;width:300px;}
+.pp104{align-self:stretch;flex-shrink:0;width:20px;}
+.pp105{flex-shrink:0;height:16px;width:16px;}
+.pp106{align-items:center;display:flex;flex-shrink:0;height:16px;justify-content:center;width:16px;}
+.pp107{display:flex;flex-basis:0px;flex-direction:column;flex-grow:1;gap:3px;min-width:0px;}
+.pp108{color:var(--color-foreground);display:-webkit-box;font-family:"Inter", system-ui;font-size:14px;line-height:18px;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:1;}
+.pp109{align-items:center;display:flex;gap:8px;min-width:0px;}
+.pp110{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Geist Mono", system-ui;font-size:12px;line-height:16px;width:max-content;}
+.pp111{align-items:center;display:flex;flex-shrink:0;gap:6px;}
+.pp112{align-items:center;background-color:#4ADE8033;border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;height:18px;justify-content:center;width:18px;}
+.pp113{color:#4ADE80;font-family:"Inter", system-ui;font-size:9px;font-weight:600;line-height:10px;}
+.pp114{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:12px;line-height:16px;}
+.pp115{color:var(--color-subtle-foreground);display:-webkit-box;font-family:"Geist Mono", system-ui;font-size:12px;line-height:16px;min-width:0px;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:1;}
+.pp116{display:flex;flex-shrink:0;min-width:0px;overflow:clip;width:148px;}
+.pp117{flex-shrink:0;width:132px;}
+.pp118{display:flex;flex-shrink:0;gap:4px;min-width:0px;overflow:clip;width:132px;}
+.pp119{align-items:center;border-color:var(--color-border-strong);border-radius:var(--radius-xs);border-style:solid;border-width:1px;display:flex;height:20px;padding-inline:6px;}
+.pp120{align-items:center;display:flex;flex-shrink:0;gap:5px;justify-content:end;width:44px;}
+.pp121{align-items:center;border-radius:var(--radius-sm);display:flex;flex-shrink:0;height:24px;justify-content:center;width:24px;}
+.pp122{align-items:center;background-color:#5BB8FF33;border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;height:18px;justify-content:center;width:18px;}
+.pp123{color:#5BB8FF;font-family:"Inter", system-ui;font-size:9px;font-weight:600;line-height:10px;}
+.pp124{align-items:center;display:flex;flex-basis:0px;flex-grow:1;gap:8px;min-width:0px;opacity:0.5;width:300px;}
+.pp125{display:flex;flex-shrink:0;min-width:0px;opacity:0.5;overflow:clip;width:148px;}
+.pp126{display:flex;flex-direction:column;flex-shrink:0;gap:2px;min-width:0px;overflow:clip;width:132px;}
+.pp127{display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:20px;height:fit-content;padding:40px;}
+.pp128{align-items:end;display:flex;gap:24px;justify-content:space-between;padding-bottom:12px;}
+.pp129{display:flex;flex-direction:column;gap:8px;min-width:0px;}
+.pp130{align-items:center;display:flex;gap:12px;}
+.pp131{align-items:center;background-color:var(--color-muted);border-color:var(--color-border-strong);border-radius:var(--radius-xs);border-style:solid;border-width:1px;display:flex;height:24px;padding-inline:7px;}
+.pp132{color:var(--color-muted-foreground);font-family:"Geist Mono", system-ui;font-size:13px;line-height:16px;}
+.pp133{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:28px;font-weight:600;letter-spacing:-0.02em;line-height:34px;}
+.pp134{align-items:center;display:flex;flex-shrink:0;gap:8px;}
+.pp135{align-items:center;border-radius:var(--radius-md);display:flex;gap:7px;height:34px;padding-inline:12px;}
+.pp136{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:14px;font-weight:500;line-height:18px;}
+.pp137{align-items:center;background-color:var(--color-muted);border-color:var(--color-border-strong);border-radius:var(--radius-md);border-style:solid;border-width:1px;display:flex;gap:7px;height:34px;padding-left:12px;padding-right:14px;}
+.pp138{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:14px;font-weight:500;line-height:18px;}
+.pp139{background-color:var(--color-card);border-color:var(--color-border);border-radius:var(--radius-card);border-style:solid;border-width:1px;display:flex;flex-direction:column;gap:16px;padding-bottom:18px;padding-inline:24px;padding-top:22px;}
+.pp140{align-items:end;display:flex;gap:24px;justify-content:space-between;}
+.pp141{align-items:baseline;display:flex;gap:12px;}
+.pp142{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:44px;font-weight:600;letter-spacing:-0.03em;line-height:48px;}
+.pp143{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:14px;line-height:18px;}
+.pp144{align-items:center;display:flex;flex-shrink:0;gap:24px;}
+.pp145{display:flex;flex-direction:column;gap:4px;}
+.pp146{align-items:center;display:flex;gap:6px;}
+.pp147{background-color:var(--color-success);border-radius:calc(infinity * 1px);flex-shrink:0;height:8px;width:8px;}
+.pp148{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:20px;font-weight:600;line-height:24px;}
+.pp149{background-color:var(--color-primary);border-radius:calc(infinity * 1px);flex-shrink:0;height:8px;width:8px;}
+.pp150{background-color:var(--color-subtle-foreground);border-radius:calc(infinity * 1px);flex-shrink:0;height:8px;width:8px;}
+.pp151{background-color:var(--color-border);flex-shrink:0;height:40px;width:1px;}
+.pp152{background-color:var(--color-input);border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;gap:2px;height:8px;overflow:clip;}
+.pp153{background-color:var(--color-success);height:8px;width:12.5%;}
+.pp154{background-color:var(--color-primary);height:8px;width:18.75%;}
+.pp155{align-items:center;background-color:var(--color-input);border-color:var(--color-border-strong);border-radius:calc(infinity * 1px);border-style:solid;border-width:1px;display:flex;flex-shrink:0;height:16px;padding:2px;width:28px;}
+.pp156{background-color:var(--color-muted-foreground);border-radius:calc(infinity * 1px);flex-shrink:0;height:10px;width:10px;}
+.pp157{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:16px;min-width:max-content;width:max-content;}
+.pp158{align-items:center;display:flex;gap:8px;padding-left:38px;}
+.pp159{border-top-color:var(--color-border);border-top-style:solid;border-top-width:1px;display:none;padding-top:14px;}
+.pp160{align-items:center;background-color:color-mix(in srgb,var(--color-warning) 14%, transparent);border-radius:var(--radius-sm);display:flex;gap:6px;height:22px;padding-inline:8px;}
+.pp161{color:var(--color-warning);font-family:"Inter", system-ui;font-size:12px;font-weight:500;line-height:16px;}
+.pp162{color:var(--color-muted-foreground);flex-basis:0px;flex-grow:1;font-family:"Inter", system-ui;font-size:13px;line-height:16px;min-width:0px;}
+.pp163{color:var(--color-primary);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:16px;}
+.pp164{align-items:center;display:flex;gap:8px;}
+.pp165{align-items:center;border-color:var(--color-border-strong);border-radius:var(--radius-md);border-style:solid;border-width:1px;display:flex;gap:6px;height:34px;padding-left:12px;padding-right:10px;}
+.pp166{flex-grow:1;}
+.pp167{align-items:center;display:flex;gap:8px;height:34px;padding-inline:4px;}
+.pp168{align-items:center;background-color:var(--color-primary-track);border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;height:18px;justify-content:end;padding:2px;width:30px;}
+.pp169{background-color:var(--color-thumb);border-radius:calc(infinity * 1px);flex-shrink:0;height:14px;width:14px;}
+.pp170{align-items:center;border-color:var(--color-border-strong);border-radius:var(--radius-md);border-style:solid;border-width:1px;display:flex;flex-shrink:0;height:34px;justify-content:center;width:34px;}
+.pp171{background-color:var(--color-card);border-color:var(--color-border);border-radius:var(--radius-menu);border-style:solid;border-width:1px;display:flex;flex-direction:column;height:fit-content;overflow:clip;}
+.pp172{color:var(--color-subtle-foreground);flex-basis:0px;flex-grow:1;font-family:"Inter", system-ui;font-size:13px;line-height:16px;width:300px;}
+.pp173{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;min-width:0px;width:148px;}
+.pp174{color:var(--color-muted-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;width:132px;}
+.pp175{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;min-width:0px;width:132px;}
+.pp176{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:13px;line-height:16px;text-align:right;width:44px;}
+.pp177{flex-shrink:0;height:1px;width:24px;}
+.pp178{color:var(--color-foreground);display:-webkit-box;font-family:"Inter", system-ui;font-size:14px;font-weight:500;line-height:18px;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:1;}
+.pp179{display:flex;flex-direction:column;flex-shrink:0;gap:5px;width:132px;}
+.pp180{background-color:var(--color-input);border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;height:4px;overflow:clip;}
+.pp181{background-color:var(--color-success);width:12.5%;}
+.pp182{background-color:var(--color-primary);width:18.75%;}
+.pp183{align-items:baseline;display:flex;gap:6px;}
+.pp184{color:var(--color-foreground);flex-shrink:0;font-family:"Geist Mono", system-ui;font-size:11px;line-height:14px;width:max-content;}
+.pp185{color:var(--color-subtle-foreground);flex-shrink:0;font-family:"Inter", system-ui;font-size:11px;line-height:14px;width:max-content;}
+.pp186{}
+.pp187{align-items:center;display:flex;flex-shrink:0;gap:6px;height:28px;padding-inline:8px;}
+.pp188{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:11px;font-weight:600;letter-spacing:0.06em;line-height:14px;text-transform:uppercase;}
+.pp189{color:var(--color-subtle-foreground);font-family:"Geist Mono", system-ui;font-size:11px;line-height:14px;}
+.pp190{background-color:var(--color-card);border-color:var(--color-border);border-radius:10px;border-style:solid;border-width:1px;display:flex;flex-direction:column;gap:10px;padding:12px;}
+.pp191{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:13px;font-weight:500;line-height:18px;}
+.pp192{background-color:var(--color-input);border-radius:calc(infinity * 1px);display:flex;flex-basis:0%;flex-grow:1;height:4px;overflow:clip;}
+.pp193{align-items:center;background-color:var(--color-muted);border-radius:5px;display:flex;gap:4px;height:20px;padding-inline:7px;}
+.pp194{color:var(--color-muted-foreground);font-family:"Inter", system-ui;font-size:11px;font-weight:500;line-height:14px;}
+.pp195{align-items:center;border-color:var(--color-border-strong);border-radius:5px;border-style:dashed;border-width:1px;display:flex;height:20px;padding-inline:7px;}
+.pp196{color:var(--color-subtle-foreground);font-family:"Inter", system-ui;font-size:11px;line-height:14px;}
+.pp197{align-items:center;background-color:var(--color-primary-soft);border-radius:5px;display:flex;gap:4px;height:20px;padding-inline:7px;}
+.pp198{color:var(--color-primary);font-family:"Inter", system-ui;font-size:11px;font-weight:500;line-height:14px;}
+.pp199{align-items:center;background-color:var(--color-muted);border-radius:5px;display:flex;height:20px;padding-inline:7px;}
+.pp200{align-items:center;border-color:color-mix(in srgb,var(--color-success) 35%, transparent);border-radius:9px;border-style:dashed;border-width:1px;display:flex;flex-shrink:0;gap:8px;height:34px;padding-inline:10px;}
+.pp201{color:var(--color-muted-foreground);flex-basis:0%;flex-grow:1;font-family:"Inter", system-ui;font-size:12px;font-weight:500;line-height:16px;}
+.pp202{background-color:color-mix(in srgb,var(--color-terminal-ansi-blue) 6%, transparent);border-color:color-mix(in srgb,var(--color-terminal-ansi-blue) 18%, transparent);border-radius:14px;border-style:solid;border-width:1px;display:flex;flex-direction:column;flex-shrink:0;gap:10px;padding-bottom:8px;padding-inline:6px;padding-top:6px;width:256px;}
+.pp203{display:flex;flex-direction:column;gap:8px;padding-bottom:4px;padding-inline:10px;padding-top:10px;}
+.pp204{background-color:var(--color-terminal-ansi-blue);border-radius:3px;flex-shrink:0;height:10px;width:10px;}
+.pp205{color:var(--color-foreground);flex-basis:0%;flex-grow:1;font-family:"Inter", system-ui;font-size:15px;font-weight:600;letter-spacing:-0.01em;line-height:18px;}
+.pp206{color:var(--color-foreground);font-family:"Geist Mono", system-ui;font-size:20px;font-weight:500;letter-spacing:-0.02em;line-height:22px;}
+.pp207{color:var(--color-subtle-foreground);font-family:"Inter", system-ui;font-size:12px;line-height:16px;}
+.pp208{background-color:var(--color-input);border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;gap:2px;height:4px;overflow:clip;}
+.pp209{background-color:var(--color-success);height:4px;width:0%;}
+.pp210{background-color:color-mix(in srgb,var(--color-terminal-ansi-yellow) 6%, transparent);border-color:color-mix(in srgb,var(--color-terminal-ansi-yellow) 18%, transparent);border-radius:14px;border-style:solid;border-width:1px;display:flex;flex-direction:column;flex-shrink:0;gap:10px;padding-bottom:8px;padding-inline:6px;padding-top:6px;width:256px;}
+.pp211{background-color:var(--color-terminal-ansi-yellow);border-radius:3px;flex-shrink:0;height:10px;width:10px;}
+.pp212{background-color:color-mix(in srgb,var(--color-terminal-ansi-cyan) 6%, transparent);border-color:color-mix(in srgb,var(--color-terminal-ansi-cyan) 18%, transparent);border-radius:14px;border-style:solid;border-width:1px;display:flex;flex-direction:column;flex-shrink:0;gap:10px;padding-bottom:8px;padding-inline:6px;padding-top:6px;width:256px;}
+.pp213{background-color:var(--color-terminal-ansi-cyan);border-radius:3px;flex-shrink:0;height:10px;width:10px;}
+.pp214{background-color:color-mix(in srgb,var(--color-terminal-ansi-magenta) 6%, transparent);border-color:color-mix(in srgb,var(--color-terminal-ansi-magenta) 18%, transparent);border-radius:14px;border-style:solid;border-width:1px;display:flex;flex-direction:column;flex-shrink:0;gap:10px;padding-bottom:8px;padding-inline:6px;padding-top:6px;width:256px;}
+.pp215{background-color:var(--color-terminal-ansi-magenta);border-radius:3px;flex-shrink:0;height:10px;width:10px;}
+.pp216{background-color:var(--color-success);height:4px;width:50%;}
+.pp217{align-items:center;border-radius:var(--radius-md);display:flex;gap:7px;height:34px;padding-left:12px;padding-right:14px;}
+.pp218{align-items:start;background-color:var(--color-card);border-color:var(--color-border);border-radius:var(--radius-card);border-style:solid;border-width:1px;display:flex;gap:24px;padding-block:22px;padding-inline:24px;}
+.pp219{align-items:center;background-color:var(--color-primary-soft);border-radius:var(--radius-md);display:flex;flex-shrink:0;height:36px;justify-content:center;width:36px;}
+.pp220{display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:8px;min-width:0px;}
+.pp221{color:var(--color-primary);font-family:"Inter", system-ui;font-size:13px;font-weight:500;letter-spacing:0.06em;line-height:16px;text-transform:uppercase;}
+.pp222{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:20px;font-weight:500;letter-spacing:-0.01em;line-height:28px;}
+.pp223{align-items:center;background-color:var(--color-muted);border-color:var(--color-border-strong);border-radius:var(--radius-md);border-style:solid;border-width:1px;display:flex;flex-shrink:0;gap:7px;height:30px;padding-left:10px;padding-right:12px;}
+.pp224{display:flex;flex-direction:column;gap:2px;}
+.pp225{color:var(--color-foreground);font-family:"Inter", system-ui;font-size:16px;font-weight:500;line-height:20px;}
+.pp226{align-self:stretch;background-color:var(--color-input);border-radius:calc(infinity * 1px);display:flex;flex-shrink:0;gap:2px;height:10px;overflow:clip;}
+.pp227{background-color:var(--color-success);flex-basis:0%;flex-grow:2;}
+.pp228{background-color:var(--color-primary);flex-basis:0%;flex-grow:3;}
+.pp229{background-color:var(--color-border-strong);flex-basis:0%;flex-grow:11;}
+.pp230{align-items:center;background-color:var(--color-primary);border-color:var(--color-primary);border-radius:calc(infinity * 1px);border-style:solid;border-width:1px;display:flex;flex-shrink:0;height:16px;justify-content:end;padding:2px;width:28px;}
+.pp231{background-color:var(--color-shell);border-radius:calc(infinity * 1px);flex-shrink:0;height:10px;width:10px;}
+.pp232{background-color:var(--color-card);border-color:var(--color-border);border-radius:var(--radius-card);border-style:solid;border-width:1px;display:flex;flex-direction:column;gap:12px;padding-bottom:20px;padding-inline:20px;padding-top:16px;width:816px;}
+.pp233{display:flex;flex-basis:0%;flex-direction:column;flex-grow:1;gap:2px;min-width:0px;}
+.pp234{align-items:center;background-color:var(--color-muted);border-color:var(--color-border);border-radius:var(--radius-menu);border-style:solid;border-width:1px;display:flex;flex-shrink:0;gap:2px;height:34px;padding:3px;}
+.pp235{align-items:center;background-color:var(--color-input);border-radius:var(--radius-control-xs);box-shadow:var(--color-shadow-raised) 0px 1px 2px;display:flex;gap:6px;height:26px;padding-inline:10px;}
+.pp236{align-items:center;border-radius:var(--radius-control-xs);display:flex;gap:6px;height:26px;padding-inline:10px;}
+.pp237{display:grid;}

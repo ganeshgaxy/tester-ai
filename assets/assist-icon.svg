@@ -1,0 +1,7 @@
+﻿<svg width="112" height="112" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="_594-0__35z3x60" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1C1D24" /><stop offset="1" stop-color="#0E0F13" /></linearGradient><linearGradient id="_594-0__35z3x61" gradientUnits="userSpaceOnUse" x1="31" y1="90" x2="60" y2="30"><stop offset="0" stop-color="#2346D8" /><stop offset="1" stop-color="#3F78FF" /></linearGradient><linearGradient id="_594-0__35z3x62" gradientUnits="userSpaceOnUse" x1="60" y1="30" x2="89" y2="90"><stop offset="0" stop-color="#B9DCFF" /><stop offset="1" stop-color="#5BB8FF" /></linearGradient></defs>
+      <rect width="120" height="120" rx="28" fill="url(#_594-0__35z3x60)" />
+      <rect x="0.75" y="0.75" width="118.5" height="118.5" rx="27.25" fill="none" stroke="#FFFFFF14" stroke-width="1.5" />
+      <path d="M60 30 L31 90 L50 90 L60 70 Z" fill="url(#_594-0__35z3x61)" stroke="url(#_594-0__35z3x61)" stroke-width="4" stroke-linejoin="round" />
+      <path d="M60 30 L60 70 L70 90 L89 90 Z" fill="url(#_594-0__35z3x62)" stroke="url(#_594-0__35z3x62)" stroke-width="4" stroke-linejoin="round" />
+    </svg>
